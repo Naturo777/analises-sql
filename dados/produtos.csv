@@ -1,0 +1,27 @@
+produto_id,sku,produto,categoria,preco_custo,preco_venda,estoque_atual,estoque_minimo
+27,NX-0001,Smartphone Orion S12 128 GB,Smartphones,1290,1898.9,14,8
+28,NX-0002,Smartphone Orion S12 Pro 256 GB,Smartphones,2150,3198.9,18,6
+29,NX-0003,Smartphone Vela A5 64 GB,Smartphones,620,998.9,19,10
+30,NX-0004,Smartphone Kairo X Fold,Smartphones,5200,7498.9,1,3
+31,NX-0005,Notebook Atlas 14 Core i5 16 GB,Notebooks,2700,3898.9,0,5
+32,NX-0006,Notebook Atlas 16 Ryzen 7 32 GB,Notebooks,4300,5998.9,6,4
+33,NX-0007,Notebook Pena Air 13 8 GB,Notebooks,1850,2698.9,9,5
+34,NX-0008,Tablet Lume Tab 11 128 GB,Tablets,980,1498.9,15,5
+35,NX-0009,Tablet Lume Tab Kids 8,Tablets,390,648.9,17,6
+36,NX-0010,Fone Eco Buds Pro com cancelamento de ruído,Áudio,210,398.9,50,15
+37,NX-0011,Headphone Eco Studio 700,Áudio,480,848.9,9,6
+38,NX-0012,Caixa de som Pulse Go à prova d'água,Áudio,160,298.9,28,10
+39,NX-0013,Soundbar Pulse Cinema 2.1,Áudio,620,1098.9,16,4
+40,NX-0014,"Smart TV Horizon 50"" 4K",Smart TVs,1750,2598.9,7,4
+41,NX-0015,"Smart TV Horizon 65"" QLED",Smart TVs,3400,4798.9,8,3
+42,NX-0016,Console Nebula One 1 TB,Games,2900,3998.9,4,4
+43,NX-0017,Controle sem fio Nebula,Games,180,348.9,35,10
+44,NX-0018,Headset gamer Raio 7.1,Games,150,298.9,24,8
+45,NX-0019,Smartwatch Pulso Fit 3,Wearables,320,598.9,13,8
+46,NX-0020,Pulseira inteligente Pulso Band,Wearables,95,188.9,51,10
+47,NX-0021,Carregador turbo USB-C 65 W,Acessórios,55,128.9,109,20
+48,NX-0022,Power bank 20.000 mAh,Acessórios,75,168.9,51,15
+49,NX-0023,Cabo USB-C trançado 2 m,Acessórios,12,48.9,87,30
+50,NX-0024,Mouse sem fio Silencio,Acessórios,38,88.9,70,15
+51,NX-0025,Teclado mecânico Tecla K2,Acessórios,160,328.9,19,8
+52,NX-0026,Webcam Visio Full HD,Acessórios,110,228.9,9,6

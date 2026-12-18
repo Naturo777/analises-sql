@@ -1,0 +1,1382 @@
+pedido_id,pedido,data,uf,cidade,canal,status,transportadora,frete,custo_frete,previsao_entrega,entregue_em,entregue_no_prazo
+1384,PED-00BEF0,2025-12-13,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2025-12-19,2025-12-18,Sim
+1385,PED-00DDDF,2025-12-13,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2025-12-18,2025-12-19,Não
+1386,PED-00FCCE,2025-12-13,ES,Vitória,Site,Entregue,Jadlog,24.9,21.16,2025-12-18,2025-12-16,Sim
+1387,PED-011BBD,2025-12-13,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2025-12-19,2025-12-19,Sim
+1388,PED-013AAC,2025-12-13,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2025-12-19,2025-12-19,Sim
+1389,PED-01599B,2025-12-13,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2025-12-18,2025-12-17,Sim
+1390,PED-01788A,2025-12-13,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2025-12-20,2025-12-19,Sim
+1391,PED-019779,2025-12-14,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2025-12-21,2025-12-20,Sim
+1392,PED-01B668,2025-12-14,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2025-12-20,2025-12-20,Sim
+1393,PED-01D557,2025-12-14,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2025-12-19,2025-12-19,Sim
+1394,PED-01F446,2025-12-14,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2025-12-20,2025-12-20,Sim
+1395,PED-021335,2025-12-14,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2025-12-19,2025-12-19,Sim
+1396,PED-023224,2025-12-14,RJ,Duque de Caxias,WhatsApp,Entregue,Jadlog,0.0,18.7,2025-12-19,2025-12-17,Sim
+1397,PED-025113,2025-12-14,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2025-12-20,2025-12-19,Sim
+1398,PED-027002,2025-12-14,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2025-12-19,2025-12-20,Não
+1399,PED-028EF1,2025-12-14,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2025-12-20,2025-12-19,Sim
+1400,PED-02ADE0,2025-12-15,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2025-12-20,2025-12-18,Sim
+1401,PED-02CCCF,2025-12-15,ES,Vitória,WhatsApp,Entregue,Loggi,0.0,18.7,2025-12-20,2025-12-20,Sim
+1402,PED-02EBBE,2025-12-15,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2025-12-21,2025-12-21,Sim
+1403,PED-030AAD,2025-12-16,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2025-12-21,2025-12-22,Não
+1404,PED-03299C,2025-12-16,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2025-12-21,2025-12-21,Sim
+1405,PED-03488B,2025-12-16,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2025-12-22,2025-12-20,Sim
+1406,PED-03677A,2025-12-16,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2025-12-23,2025-12-22,Sim
+1407,PED-038669,2025-12-16,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2025-12-22,2025-12-21,Sim
+1408,PED-03A558,2025-12-16,ES,Vitória,WhatsApp,Entregue,Loggi,0.0,18.7,2025-12-21,2025-12-22,Não
+1409,PED-03C447,2025-12-16,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2025-12-22,2025-12-21,Sim
+1410,PED-03E336,2025-12-17,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2025-12-23,2025-12-22,Sim
+1411,PED-040225,2025-12-17,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2025-12-24,2025-12-24,Sim
+1412,PED-042114,2025-12-17,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2025-12-22,2025-12-23,Não
+1413,PED-044003,2025-12-17,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2025-12-23,2025-12-24,Não
+1414,PED-045EF2,2025-12-17,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2025-12-24,2025-12-24,Sim
+1415,PED-047DE1,2025-12-17,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2025-12-24,2025-12-22,Sim
+1416,PED-049CD0,2025-12-17,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2025-12-24,2025-12-25,Não
+1417,PED-04BBBF,2025-12-18,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2025-12-23,2025-12-22,Sim
+1418,PED-04DAAE,2025-12-18,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2025-12-25,2025-12-25,Sim
+1419,PED-04F99D,2025-12-18,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2025-12-23,2025-12-22,Sim
+1420,PED-05188C,2025-12-18,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2025-12-24,2025-12-24,Sim
+1421,PED-05377B,2025-12-18,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2025-12-24,2025-12-25,Não
+1422,PED-05566A,2025-12-18,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2025-12-23,2025-12-24,Não
+1423,PED-057559,2025-12-18,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2025-12-24,2025-12-24,Sim
+1424,PED-059448,2025-12-18,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2025-12-23,2025-12-24,Não
+1425,PED-05B337,2025-12-18,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2025-12-24,2025-12-24,Sim
+1426,PED-05D226,2025-12-19,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2025-12-24,2025-12-25,Não
+1427,PED-05F115,2025-12-19,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2025-12-24,2025-12-23,Sim
+1428,PED-061004,2025-12-19,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2025-12-26,2025-12-27,Não
+1429,PED-062EF3,2025-12-19,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2025-12-25,2025-12-24,Sim
+1430,PED-064DE2,2025-12-19,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2025-12-25,2025-12-23,Sim
+1431,PED-066CD1,2025-12-19,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2025-12-26,2025-12-26,Sim
+1432,PED-068BC0,2025-12-20,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2025-12-26,2025-12-27,Não
+1433,PED-06AAAF,2025-12-20,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2025-12-25,2025-12-23,Sim
+1434,PED-06C99E,2025-12-20,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2025-12-27,2025-12-25,Sim
+1435,PED-06E88D,2025-12-20,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2025-12-27,2025-12-25,Sim
+1436,PED-07077C,2025-12-21,SP,Campinas,Site,Cancelado,Sem envio,24.9,21.16,2025-12-28,,
+1437,PED-07266B,2025-12-21,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2025-12-26,2025-12-24,Sim
+1438,PED-07455A,2025-12-21,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2025-12-27,2025-12-27,Sim
+1439,PED-076449,2025-12-21,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2025-12-27,2025-12-26,Sim
+1440,PED-078338,2025-12-21,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2025-12-28,2025-12-27,Sim
+1441,PED-07A227,2025-12-21,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2025-12-27,2025-12-28,Não
+1442,PED-07C116,2025-12-22,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2025-12-29,2025-12-29,Sim
+1443,PED-07E005,2025-12-22,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2025-12-28,2025-12-28,Sim
+1444,PED-07FEF4,2025-12-22,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2025-12-28,2025-12-29,Não
+1445,PED-081DE3,2025-12-22,SP,São Paulo,WhatsApp,Entregue,Correios,24.9,21.16,2025-12-28,2025-12-26,Sim
+1446,PED-083CD2,2025-12-23,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2025-12-30,2025-12-29,Sim
+1447,PED-085BC1,2025-12-23,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2025-12-30,2025-12-30,Sim
+1448,PED-087AB0,2025-12-23,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2025-12-29,2025-12-27,Sim
+1449,PED-08999F,2025-12-23,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2025-12-30,2025-12-30,Sim
+1450,PED-08B88E,2025-12-24,ES,Vitória,WhatsApp,Entregue,Loggi,0.0,18.7,2025-12-29,2025-12-30,Não
+1451,PED-08D77D,2025-12-24,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2025-12-29,2025-12-29,Sim
+1452,PED-08F66C,2025-12-24,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2025-12-29,2025-12-29,Sim
+1453,PED-09155B,2025-12-24,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2025-12-31,2025-12-29,Sim
+1454,PED-09344A,2025-12-24,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2025-12-29,2025-12-29,Sim
+1455,PED-095339,2025-12-25,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2025-12-30,2025-12-29,Sim
+1456,PED-097228,2025-12-25,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2025-12-31,2026-01-01,Não
+1457,PED-099117,2025-12-25,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2025-12-31,2025-12-31,Sim
+1458,PED-09B006,2025-12-25,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2025-12-31,2026-01-01,Não
+1459,PED-09CEF5,2025-12-25,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-01-01,2026-01-01,Sim
+1460,PED-09EDE4,2025-12-25,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-01-01,2025-12-30,Sim
+1461,PED-0A0CD3,2025-12-25,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2025-12-30,2025-12-28,Sim
+1462,PED-0A2BC2,2025-12-26,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-01,2025-12-30,Sim
+1463,PED-0A4AB1,2025-12-26,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-01-02,2026-01-03,Não
+1464,PED-0A69A0,2025-12-26,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-01-02,2026-01-03,Não
+1465,PED-0A888F,2025-12-26,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2025-12-31,2025-12-29,Sim
+1466,PED-0AA77E,2025-12-26,ES,Vitória,Site,Entregue,Correios,24.9,21.16,2026-01-02,2026-01-03,Não
+1467,PED-0AC66D,2025-12-27,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-01-03,2026-01-04,Não
+1468,PED-0AE55C,2025-12-27,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-01-03,2026-01-03,Sim
+1469,PED-0B044B,2025-12-27,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-01-03,2026-01-04,Não
+1470,PED-0B233A,2025-12-27,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-01-03,2026-01-02,Sim
+1471,PED-0B4229,2025-12-27,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-01-03,2026-01-01,Sim
+1472,PED-0B6118,2025-12-27,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-01-03,2026-01-01,Sim
+1473,PED-0B8007,2025-12-27,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-01-03,2026-01-03,Sim
+1474,PED-0B9EF6,2025-12-28,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-01-04,2026-01-04,Sim
+1475,PED-0BBDE5,2025-12-28,RJ,Belford Roxo,Site,Cancelado,Sem envio,0.0,18.7,2026-01-04,,
+1476,PED-0BDCD4,2025-12-28,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-01-04,2026-01-05,Não
+1477,PED-0BFBC3,2025-12-28,ES,Vitória,Site,Entregue,Jadlog,24.9,21.16,2026-01-02,2026-01-01,Sim
+1478,PED-0C1AB2,2025-12-28,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-01-04,2026-01-05,Não
+1479,PED-0C39A1,2025-12-28,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-01-04,2026-01-02,Sim
+1480,PED-0C5890,2025-12-28,PR,Curitiba,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-01-04,2026-01-04,Sim
+1481,PED-0C777F,2025-12-28,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-01-03,2026-01-02,Sim
+1482,PED-0C966E,2025-12-28,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-01-02,2026-01-02,Sim
+1483,PED-0CB55D,2025-12-29,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-01-05,,
+1484,PED-0CD44C,2025-12-29,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-01-05,2026-01-04,Sim
+1485,PED-0CF33B,2025-12-29,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2026-01-05,2026-01-05,Sim
+1486,PED-0D122A,2025-12-29,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-01-04,2026-01-03,Sim
+1487,PED-0D3119,2025-12-29,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-01-03,2026-01-01,Sim
+1488,PED-0D5008,2025-12-29,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-01-03,2026-01-02,Sim
+1489,PED-0D6EF7,2025-12-29,RJ,Niterói,WhatsApp,Entregue,Correios,0.0,18.7,2026-01-04,2026-01-02,Sim
+1490,PED-0D8DE6,2025-12-29,MG,Belo Horizonte,WhatsApp,Entregue,Correios,0.0,18.7,2026-01-03,2026-01-03,Sim
+1491,PED-0DACD5,2025-12-29,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-01-05,,
+1492,PED-0DCBC4,2025-12-30,RS,Porto Alegre,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-01-05,2026-01-03,Sim
+1493,PED-0DEAB3,2025-12-30,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-01-05,2026-01-05,Sim
+1494,PED-0E09A2,2025-12-30,RJ,Rio de Janeiro,WhatsApp,Cancelado,Sem envio,0.0,18.7,2026-01-06,,
+1495,PED-0E2891,2025-12-30,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-01-04,2026-01-05,Não
+1496,PED-0E4780,2025-12-30,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-01-06,2026-01-05,Sim
+1497,PED-0E666F,2025-12-30,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-01-05,2026-01-05,Sim
+1498,PED-0E855E,2025-12-30,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-01-04,2026-01-04,Sim
+1499,PED-0EA44D,2025-12-30,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-01-05,2026-01-03,Sim
+1500,PED-0EC33C,2025-12-30,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-01-06,2026-01-07,Não
+1501,PED-0EE22B,2025-12-31,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-01-05,2026-01-03,Sim
+1502,PED-0F011A,2025-12-31,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-01-06,2026-01-04,Sim
+1503,PED-0F2009,2025-12-31,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-06,2026-01-07,Não
+1504,PED-0F3EF8,2025-12-31,ES,Vitória,Site,Entregue,Jadlog,24.9,21.16,2026-01-05,2026-01-04,Sim
+1505,PED-0F5DE7,2025-12-31,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-06,2026-01-05,Sim
+1506,PED-0F7CD6,2025-12-31,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-01-07,2026-01-07,Sim
+1507,PED-0F9BC5,2025-12-31,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-01-06,2026-01-07,Não
+1508,PED-0FBAB4,2026-01-01,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-01-07,2026-01-08,Não
+1509,PED-0FD9A3,2026-01-01,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-01-06,2026-01-05,Sim
+1510,PED-0FF892,2026-01-01,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-08,2026-01-07,Sim
+1511,PED-101781,2026-01-02,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-08,2026-01-09,Não
+1512,PED-103670,2026-01-02,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-01-07,2026-01-07,Sim
+1513,PED-10555F,2026-01-03,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-08,2026-01-06,Sim
+1514,PED-10744E,2026-01-03,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-01-10,,
+1515,PED-10933D,2026-01-03,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-01-08,2026-01-08,Sim
+1516,PED-10B22C,2026-01-03,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-09,2026-01-09,Sim
+1517,PED-10D11B,2026-01-03,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-09,2026-01-09,Sim
+1518,PED-10F00A,2026-01-04,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-01-10,2026-01-11,Não
+1519,PED-110EF9,2026-01-04,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-01-09,2026-01-10,Não
+1520,PED-112DE8,2026-01-05,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-01-12,2026-01-13,Não
+1521,PED-114CD7,2026-01-05,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-01-12,2026-01-12,Sim
+1522,PED-116BC6,2026-01-05,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-11,2026-01-11,Sim
+1523,PED-118AB5,2026-01-06,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-01-12,2026-01-10,Sim
+1524,PED-11A9A4,2026-01-06,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-01-11,2026-01-12,Não
+1525,PED-11C893,2026-01-07,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-01-13,2026-01-12,Sim
+1526,PED-11E782,2026-01-08,PR,Curitiba,WhatsApp,Entregue,Loggi,0.0,18.7,2026-01-14,2026-01-15,Não
+1527,PED-120671,2026-01-08,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-01-13,2026-01-11,Sim
+1528,PED-122560,2026-01-08,RJ,Niterói,WhatsApp,Entregue,Correios,19.9,16.92,2026-01-14,2026-01-12,Sim
+1529,PED-12444F,2026-01-09,MG,Belo Horizonte,WhatsApp,Entregue,Correios,24.9,21.16,2026-01-14,2026-01-14,Sim
+1530,PED-12633E,2026-01-09,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-01-15,2026-01-14,Sim
+1531,PED-12822D,2026-01-09,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-01-15,2026-01-15,Sim
+1532,PED-12A11C,2026-01-09,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-01-15,2026-01-14,Sim
+1533,PED-12C00B,2026-01-09,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,19.9,16.92,2026-01-16,2026-01-16,Sim
+1534,PED-12DEFA,2026-01-09,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-14,2026-01-15,Não
+1535,PED-12FDE9,2026-01-10,MG,Belo Horizonte,WhatsApp,Entregue,Correios,0.0,18.7,2026-01-15,2026-01-15,Sim
+1536,PED-131CD8,2026-01-10,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-01-16,2026-01-16,Sim
+1537,PED-133BC7,2026-01-10,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-01-15,2026-01-14,Sim
+1538,PED-135AB6,2026-01-10,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-01-16,2026-01-16,Sim
+1539,PED-1379A5,2026-01-10,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-17,2026-01-17,Sim
+1540,PED-139894,2026-01-11,RJ,Belford Roxo,Site,Cancelado,Sem envio,0.0,18.7,2026-01-18,,
+1541,PED-13B783,2026-01-11,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-16,2026-01-16,Sim
+1542,PED-13D672,2026-01-12,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-18,2026-01-19,Não
+1543,PED-13F561,2026-01-12,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-19,2026-01-18,Sim
+1544,PED-141450,2026-01-13,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-01-19,2026-01-19,Sim
+1545,PED-14333F,2026-01-14,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-01-21,2026-01-19,Sim
+1546,PED-14522E,2026-01-14,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-01-21,2026-01-19,Sim
+1547,PED-14711D,2026-01-15,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-01-20,2026-01-18,Sim
+1548,PED-14900C,2026-01-15,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-01-22,2026-01-22,Sim
+1549,PED-14AEFB,2026-01-15,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-01-21,2026-01-22,Não
+1550,PED-14CDEA,2026-01-17,SP,Campinas,Site,Entregue,Correios,24.9,21.16,2026-01-22,2026-01-22,Sim
+1551,PED-14ECD9,2026-01-17,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-01-24,2026-01-24,Sim
+1552,PED-150BC8,2026-01-18,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-01-24,2026-01-22,Sim
+1553,PED-152AB7,2026-01-18,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-23,2026-01-23,Sim
+1554,PED-1549A6,2026-01-18,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-01-24,2026-01-24,Sim
+1555,PED-156895,2026-01-18,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-01-23,2026-01-23,Sim
+1556,PED-158784,2026-01-19,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-01-24,2026-01-22,Sim
+1557,PED-15A673,2026-01-20,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-01-26,2026-01-24,Sim
+1558,PED-15C562,2026-01-21,ES,Vitória,WhatsApp,Entregue,Correios,0.0,18.7,2026-01-26,2026-01-26,Sim
+1559,PED-15E451,2026-01-21,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-01-28,2026-01-28,Sim
+1560,PED-160340,2026-01-21,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-01-27,2026-01-26,Sim
+1561,PED-16222F,2026-01-22,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-01-29,2026-01-29,Sim
+1562,PED-16411E,2026-01-22,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-01-28,2026-01-28,Sim
+1563,PED-16600D,2026-01-22,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-01-29,2026-01-29,Sim
+1564,PED-167EFC,2026-01-23,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-01-29,2026-01-28,Sim
+1565,PED-169DEB,2026-01-23,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-01-28,2026-01-28,Sim
+1566,PED-16BCDA,2026-01-24,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-01-30,2026-01-28,Sim
+1567,PED-16DBC9,2026-01-25,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-02-01,2026-02-01,Sim
+1568,PED-16FAB8,2026-01-25,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-01-30,2026-01-31,Não
+1569,PED-1719A7,2026-01-25,BA,Salvador,Site,Entregue,Loggi,39.9,33.92,2026-02-01,2026-02-01,Sim
+1570,PED-173896,2026-01-26,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-02-02,2026-02-02,Sim
+1571,PED-175785,2026-01-26,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-02-02,2026-02-03,Não
+1572,PED-177674,2026-01-27,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-02-02,2026-02-02,Sim
+1573,PED-179563,2026-01-27,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-02-03,2026-02-04,Não
+1574,PED-17B452,2026-01-28,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-02-03,2026-02-04,Não
+1575,PED-17D341,2026-01-28,SP,Campinas,WhatsApp,Entregue,Correios,24.9,21.16,2026-02-04,2026-02-02,Sim
+1576,PED-17F230,2026-01-29,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-02-05,2026-02-06,Não
+1577,PED-18111F,2026-01-30,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-02-05,2026-02-04,Sim
+1578,PED-18300E,2026-01-30,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-02-04,2026-02-04,Sim
+1579,PED-184EFD,2026-01-31,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-02-07,2026-02-05,Sim
+1580,PED-186DEC,2026-01-31,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-02-07,2026-02-08,Não
+1581,PED-188CDB,2026-01-31,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-02-06,2026-02-06,Sim
+1582,PED-18ABCA,2026-02-01,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-02-07,2026-02-08,Não
+1583,PED-18CAB9,2026-02-01,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-02-06,2026-02-06,Sim
+1584,PED-18E9A8,2026-02-01,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-02-07,2026-02-07,Sim
+1585,PED-190897,2026-02-03,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-02-10,2026-02-10,Sim
+1586,PED-192786,2026-02-03,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-02-10,2026-02-10,Sim
+1587,PED-194675,2026-02-03,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-02-09,2026-02-08,Sim
+1588,PED-196564,2026-02-04,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-02-09,2026-02-09,Sim
+1589,PED-198453,2026-02-04,MG,Belo Horizonte,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-02-09,2026-02-08,Sim
+1590,PED-19A342,2026-02-04,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-02-11,,
+1591,PED-19C231,2026-02-04,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-02-09,2026-02-09,Sim
+1592,PED-19E120,2026-02-05,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-02-10,2026-02-10,Sim
+1593,PED-1A000F,2026-02-05,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-02-12,2026-02-11,Sim
+1594,PED-1A1EFE,2026-02-07,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-02-12,2026-02-10,Sim
+1595,PED-1A3DED,2026-02-07,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-02-12,2026-02-11,Sim
+1596,PED-1A5CDC,2026-02-08,PE,Recife,WhatsApp,Entregue,Correios,39.9,33.92,2026-02-15,2026-02-13,Sim
+1597,PED-1A7BCB,2026-02-09,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-02-14,2026-02-14,Sim
+1598,PED-1A9ABA,2026-02-09,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-02-14,2026-02-12,Sim
+1599,PED-1AB9A9,2026-02-09,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-02-15,2026-02-15,Sim
+1600,PED-1AD898,2026-02-10,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-02-17,2026-02-18,Não
+1601,PED-1AF787,2026-02-10,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-02-17,2026-02-17,Sim
+1602,PED-1B1676,2026-02-10,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-02-16,2026-02-15,Sim
+1603,PED-1B3565,2026-02-12,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-02-17,2026-02-15,Sim
+1604,PED-1B5454,2026-02-12,RJ,Belford Roxo,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-02-19,2026-02-19,Sim
+1605,PED-1B7343,2026-02-13,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-02-20,2026-02-19,Sim
+1606,PED-1B9232,2026-02-13,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-02-20,2026-02-21,Não
+1607,PED-1BB121,2026-02-13,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-02-19,2026-02-17,Sim
+1608,PED-1BD010,2026-02-13,RJ,Niterói,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-02-19,2026-02-19,Sim
+1609,PED-1BEEFF,2026-02-14,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-02-21,2026-02-21,Sim
+1610,PED-1C0DEE,2026-02-14,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-02-20,2026-02-19,Sim
+1611,PED-1C2CDD,2026-02-14,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-02-21,2026-02-20,Sim
+1612,PED-1C4BCC,2026-02-15,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-02-20,2026-02-20,Sim
+1613,PED-1C6ABB,2026-02-15,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-02-22,2026-02-23,Não
+1614,PED-1C89AA,2026-02-15,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-02-21,2026-02-20,Sim
+1615,PED-1CA899,2026-02-15,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-02-22,2026-02-20,Sim
+1616,PED-1CC788,2026-02-15,RS,Porto Alegre,WhatsApp,Entregue,Correios,39.9,33.92,2026-02-22,2026-02-22,Sim
+1617,PED-1CE677,2026-02-16,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-02-21,2026-02-22,Não
+1618,PED-1D0566,2026-02-16,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-02-22,2026-02-22,Sim
+1619,PED-1D2455,2026-02-17,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-02-22,2026-02-21,Sim
+1620,PED-1D4344,2026-02-18,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-02-24,2026-02-24,Sim
+1621,PED-1D6233,2026-02-19,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-02-26,2026-02-26,Sim
+1622,PED-1D8122,2026-02-20,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-02-27,2026-02-25,Sim
+1623,PED-1DA011,2026-02-20,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-02-27,2026-02-25,Sim
+1624,PED-1DBF00,2026-02-21,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-02-28,2026-02-28,Sim
+1625,PED-1DDDEF,2026-02-21,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-02-26,2026-02-26,Sim
+1626,PED-1DFCDE,2026-02-21,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-02-27,2026-02-25,Sim
+1627,PED-1E1BCD,2026-02-22,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-02-27,2026-02-28,Não
+1628,PED-1E3ABC,2026-02-22,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-02-28,2026-02-27,Sim
+1629,PED-1E59AB,2026-02-22,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-03-01,2026-02-27,Sim
+1630,PED-1E789A,2026-02-23,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-02-28,2026-03-01,Não
+1631,PED-1E9789,2026-02-23,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,19.9,16.92,2026-03-01,2026-03-01,Sim
+1632,PED-1EB678,2026-02-23,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-03-02,2026-03-01,Sim
+1633,PED-1ED567,2026-02-23,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-03-02,2026-03-02,Sim
+1634,PED-1EF456,2026-02-24,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-03-03,2026-03-01,Sim
+1635,PED-1F1345,2026-02-24,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-02,2026-03-02,Sim
+1636,PED-1F3234,2026-02-24,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-03-01,2026-03-02,Não
+1637,PED-1F5123,2026-02-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-03-03,2026-03-04,Não
+1638,PED-1F7012,2026-02-24,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-03-03,2026-03-03,Sim
+1639,PED-1F8F01,2026-02-25,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,19.9,16.92,2026-03-04,,
+1640,PED-1FADF0,2026-02-25,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-03-02,2026-03-03,Não
+1641,PED-1FCCDF,2026-02-27,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-03-04,2026-03-04,Sim
+1642,PED-1FEBCE,2026-02-28,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-03-05,2026-03-03,Sim
+1643,PED-200ABD,2026-02-28,BA,Salvador,WhatsApp,Entregue,Loggi,0.0,18.7,2026-03-07,2026-03-08,Não
+1644,PED-2029AC,2026-03-01,PR,Curitiba,Site,Entregue,Correios,39.9,33.92,2026-03-08,2026-03-08,Sim
+1645,PED-20489B,2026-03-01,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-03-08,2026-03-09,Não
+1646,PED-20678A,2026-03-01,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-03-07,2026-03-07,Sim
+1647,PED-208679,2026-03-02,SP,São Paulo,WhatsApp,Entregue,Loggi,24.9,21.16,2026-03-08,2026-03-06,Sim
+1648,PED-20A568,2026-03-02,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-03-07,2026-03-06,Sim
+1649,PED-20C457,2026-03-02,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-03-07,2026-03-08,Não
+1650,PED-20E346,2026-03-02,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-03-09,2026-03-08,Sim
+1651,PED-210235,2026-03-02,SP,São Paulo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-03-09,2026-03-09,Sim
+1652,PED-212124,2026-03-02,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-03-09,2026-03-09,Sim
+1653,PED-214013,2026-03-03,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-03-10,2026-03-10,Sim
+1654,PED-215F02,2026-03-03,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-03-10,2026-03-11,Não
+1655,PED-217DF1,2026-03-03,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-03-10,2026-03-10,Sim
+1656,PED-219CE0,2026-03-04,PE,Recife,WhatsApp,Entregue,Loggi,0.0,18.7,2026-03-09,2026-03-08,Sim
+1657,PED-21BBCF,2026-03-04,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-03-11,2026-03-12,Não
+1658,PED-21DABE,2026-03-04,RJ,Niterói,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-11,2026-03-10,Sim
+1659,PED-21F9AD,2026-03-04,RJ,Niterói,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-09,2026-03-07,Sim
+1660,PED-22189C,2026-03-05,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-03-12,2026-03-10,Sim
+1661,PED-22378B,2026-03-05,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-03-12,2026-03-12,Sim
+1662,PED-22567A,2026-03-06,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-03-13,2026-03-13,Sim
+1663,PED-227569,2026-03-06,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-03-11,2026-03-12,Não
+1664,PED-229458,2026-03-07,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-03-14,2026-03-15,Não
+1665,PED-22B347,2026-03-07,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-03-13,2026-03-13,Sim
+1666,PED-22D236,2026-03-07,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-03-13,2026-03-14,Não
+1667,PED-22F125,2026-03-07,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-03-13,2026-03-14,Não
+1668,PED-231014,2026-03-07,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-03-14,2026-03-14,Sim
+1669,PED-232F03,2026-03-08,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-03-15,2026-03-15,Sim
+1670,PED-234DF2,2026-03-08,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-03-15,2026-03-16,Não
+1671,PED-236CE1,2026-03-08,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-03-15,2026-03-15,Sim
+1672,PED-238BD0,2026-03-09,MG,Belo Horizonte,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-03-16,2026-03-17,Não
+1673,PED-23AABF,2026-03-09,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-03-16,2026-03-16,Sim
+1674,PED-23C9AE,2026-03-09,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-03-14,2026-03-13,Sim
+1675,PED-23E89D,2026-03-09,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-03-15,2026-03-13,Sim
+1676,PED-24078C,2026-03-09,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-03-15,2026-03-13,Sim
+1677,PED-24267B,2026-03-09,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-03-15,2026-03-15,Sim
+1678,PED-24456A,2026-03-10,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-03-15,2026-03-14,Sim
+1679,PED-246459,2026-03-10,RJ,Niterói,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-03-15,2026-03-15,Sim
+1680,PED-248348,2026-03-10,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-03-15,2026-03-16,Não
+1681,PED-24A237,2026-03-11,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-03-18,2026-03-19,Não
+1682,PED-24C126,2026-03-11,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-03-18,2026-03-19,Não
+1683,PED-24E015,2026-03-11,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-17,2026-03-16,Sim
+1684,PED-24FF04,2026-03-12,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-03-19,2026-03-19,Sim
+1685,PED-251DF3,2026-03-12,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-03-19,2026-03-17,Sim
+1686,PED-253CE2,2026-03-13,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-03-19,2026-03-17,Sim
+1687,PED-255BD1,2026-03-13,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-03-20,2026-03-20,Sim
+1688,PED-257AC0,2026-03-13,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-03-19,2026-03-19,Sim
+1689,PED-2599AF,2026-03-14,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-03-19,2026-03-19,Sim
+1690,PED-25B89E,2026-03-14,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-03-19,2026-03-17,Sim
+1691,PED-25D78D,2026-03-14,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-03-21,,
+1692,PED-25F67C,2026-03-14,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-03-20,2026-03-20,Sim
+1693,PED-26156B,2026-03-14,ES,Vitória,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-21,2026-03-21,Sim
+1694,PED-26345A,2026-03-15,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-03-22,2026-03-22,Sim
+1695,PED-265349,2026-03-15,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-03-20,2026-03-21,Não
+1696,PED-267238,2026-03-15,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-03-22,2026-03-23,Não
+1697,PED-269127,2026-03-15,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-03-21,2026-03-20,Sim
+1698,PED-26B016,2026-03-15,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-03-21,2026-03-20,Sim
+1699,PED-26CF05,2026-03-16,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-03-22,2026-03-20,Sim
+1700,PED-26EDF4,2026-03-16,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-03-21,2026-03-21,Sim
+1701,PED-270CE3,2026-03-16,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-03-23,2026-03-23,Sim
+1702,PED-272BD2,2026-03-16,ES,Vitória,Site,Entregue,Loggi,24.9,21.16,2026-03-23,2026-03-24,Não
+1703,PED-274AC1,2026-03-16,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-03-21,2026-03-22,Não
+1704,PED-2769B0,2026-03-16,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-03-22,2026-03-23,Não
+1705,PED-27889F,2026-03-17,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-03-24,2026-03-23,Sim
+1706,PED-27A78E,2026-03-17,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-03-23,2026-03-24,Não
+1707,PED-27C67D,2026-03-18,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-03-24,2026-03-24,Sim
+1708,PED-27E56C,2026-03-18,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-03-23,2026-03-21,Sim
+1709,PED-28045B,2026-03-18,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-03-25,2026-03-25,Sim
+1710,PED-28234A,2026-03-18,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-03-23,2026-03-23,Sim
+1711,PED-284239,2026-03-20,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-03-25,2026-03-26,Não
+1712,PED-286128,2026-03-20,PE,Recife,Site,Entregue,Jadlog,39.9,33.92,2026-03-26,2026-03-26,Sim
+1713,PED-288017,2026-03-20,ES,Vitória,Site,Entregue,Loggi,24.9,21.16,2026-03-25,2026-03-25,Sim
+1714,PED-289F06,2026-03-21,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-03-27,2026-03-28,Não
+1715,PED-28BDF5,2026-03-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-03-28,2026-03-29,Não
+1716,PED-28DCE4,2026-03-21,SP,São Paulo,WhatsApp,Entregue,Loggi,24.9,21.16,2026-03-26,2026-03-26,Sim
+1717,PED-28FBD3,2026-03-21,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-03-28,2026-03-27,Sim
+1718,PED-291AC2,2026-03-22,RS,Porto Alegre,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-29,2026-03-28,Sim
+1719,PED-2939B1,2026-03-22,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2026-03-29,2026-03-30,Não
+1720,PED-2958A0,2026-03-22,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-28,2026-03-29,Não
+1721,PED-29778F,2026-03-23,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-03-30,2026-03-30,Sim
+1722,PED-29967E,2026-03-23,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-03-29,2026-03-28,Sim
+1723,PED-29B56D,2026-03-23,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-03-28,2026-03-28,Sim
+1724,PED-29D45C,2026-03-23,RJ,Belford Roxo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-03-29,2026-03-30,Não
+1725,PED-29F34B,2026-03-24,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-03-30,2026-03-29,Sim
+1726,PED-2A123A,2026-03-24,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-03-30,2026-03-31,Não
+1727,PED-2A3129,2026-03-25,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-03-30,2026-03-30,Sim
+1728,PED-2A5018,2026-03-25,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-04-01,2026-04-01,Sim
+1729,PED-2A6F07,2026-03-25,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-03-31,2026-04-01,Não
+1730,PED-2A8DF6,2026-03-25,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-03-30,2026-03-31,Não
+1731,PED-2AACE5,2026-03-25,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-03-30,2026-03-29,Sim
+1732,PED-2ACBD4,2026-03-26,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-04-02,2026-04-01,Sim
+1733,PED-2AEAC3,2026-03-26,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-04-01,2026-04-02,Não
+1734,PED-2B09B2,2026-03-27,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-04-01,2026-04-01,Sim
+1735,PED-2B28A1,2026-03-27,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-04-02,2026-04-02,Sim
+1736,PED-2B4790,2026-03-27,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-04-01,2026-04-01,Sim
+1737,PED-2B667F,2026-03-28,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-04-04,2026-04-02,Sim
+1738,PED-2B856E,2026-03-28,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-04-02,2026-04-02,Sim
+1739,PED-2BA45D,2026-03-29,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-04-04,2026-04-03,Sim
+1740,PED-2BC34C,2026-03-29,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,0.0,18.7,2026-04-05,2026-04-04,Sim
+1741,PED-2BE23B,2026-03-29,PR,Curitiba,WhatsApp,Entregue,Correios,39.9,33.92,2026-04-03,2026-04-02,Sim
+1742,PED-2C012A,2026-03-29,MG,Belo Horizonte,Site,Cancelado,Sem envio,24.9,21.16,2026-04-05,,
+1743,PED-2C2019,2026-03-30,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-04-04,2026-04-03,Sim
+1744,PED-2C3F08,2026-03-30,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-04-05,2026-04-05,Sim
+1745,PED-2C5DF7,2026-03-30,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-04-06,2026-04-06,Sim
+1746,PED-2C7CE6,2026-03-31,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-04-05,2026-04-04,Sim
+1747,PED-2C9BD5,2026-03-31,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-04-06,2026-04-06,Sim
+1748,PED-2CBAC4,2026-03-31,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-04-05,2026-04-06,Não
+1749,PED-2CD9B3,2026-03-31,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-04-07,2026-04-06,Sim
+1750,PED-2CF8A2,2026-03-31,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-04-07,2026-04-07,Sim
+1751,PED-2D1791,2026-03-31,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-04-07,2026-04-05,Sim
+1752,PED-2D3680,2026-04-01,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-04-08,2026-04-07,Sim
+1753,PED-2D556F,2026-04-01,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-04-07,2026-04-08,Não
+1754,PED-2D745E,2026-04-01,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-04-06,2026-04-07,Não
+1755,PED-2D934D,2026-04-01,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-04-07,2026-04-06,Sim
+1756,PED-2DB23C,2026-04-01,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-04-07,2026-04-08,Não
+1757,PED-2DD12B,2026-04-02,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,19.9,16.92,2026-04-07,2026-04-06,Sim
+1758,PED-2DF01A,2026-04-02,SP,São Paulo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-04-09,2026-04-09,Sim
+1759,PED-2E0F09,2026-04-02,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-04-08,2026-04-08,Sim
+1760,PED-2E2DF8,2026-04-04,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-04-09,2026-04-09,Sim
+1761,PED-2E4CE7,2026-04-04,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-04-11,2026-04-10,Sim
+1762,PED-2E6BD6,2026-04-04,PR,Curitiba,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-04-11,2026-04-10,Sim
+1763,PED-2E8AC5,2026-04-04,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-04-11,2026-04-12,Não
+1764,PED-2EA9B4,2026-04-04,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-04-11,2026-04-11,Sim
+1765,PED-2EC8A3,2026-04-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-04-12,2026-04-12,Sim
+1766,PED-2EE792,2026-04-05,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-04-11,2026-04-11,Sim
+1767,PED-2F0681,2026-04-05,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-04-10,2026-04-10,Sim
+1768,PED-2F2570,2026-04-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-04-12,2026-04-12,Sim
+1769,PED-2F445F,2026-04-05,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-04-12,2026-04-12,Sim
+1770,PED-2F634E,2026-04-05,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-04-11,2026-04-10,Sim
+1771,PED-2F823D,2026-04-07,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-04-12,2026-04-12,Sim
+1772,PED-2FA12C,2026-04-07,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-04-14,2026-04-14,Sim
+1773,PED-2FC01B,2026-04-07,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,19.9,16.92,2026-04-14,,
+1774,PED-2FDF0A,2026-04-08,ES,Vitória,WhatsApp,Entregue,Loggi,0.0,18.7,2026-04-15,2026-04-15,Sim
+1775,PED-2FFDF9,2026-04-08,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-04-14,2026-04-12,Sim
+1776,PED-301CE8,2026-04-09,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-04-16,2026-04-16,Sim
+1777,PED-303BD7,2026-04-09,PR,Curitiba,WhatsApp,Entregue,Loggi,0.0,18.7,2026-04-16,2026-04-15,Sim
+1778,PED-305AC6,2026-04-09,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-04-16,2026-04-15,Sim
+1779,PED-3079B5,2026-04-10,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-04-16,2026-04-16,Sim
+1780,PED-3098A4,2026-04-10,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-04-17,2026-04-17,Sim
+1781,PED-30B793,2026-04-10,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-04-17,2026-04-17,Sim
+1782,PED-30D682,2026-04-10,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-04-15,2026-04-16,Não
+1783,PED-30F571,2026-04-11,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-04-17,2026-04-16,Sim
+1784,PED-311460,2026-04-11,PE,Recife,Site,Entregue,Correios,39.9,33.92,2026-04-16,2026-04-17,Não
+1785,PED-31334F,2026-04-11,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-04-16,2026-04-14,Sim
+1786,PED-31523E,2026-04-11,SP,São Paulo,WhatsApp,Entregue,Loggi,24.9,21.16,2026-04-16,2026-04-16,Sim
+1787,PED-31712D,2026-04-12,PR,Curitiba,WhatsApp,Entregue,Loggi,0.0,18.7,2026-04-17,2026-04-16,Sim
+1788,PED-31901C,2026-04-12,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-04-19,2026-04-17,Sim
+1789,PED-31AF0B,2026-04-12,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2026-04-18,2026-04-16,Sim
+1790,PED-31CDFA,2026-04-12,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-04-18,2026-04-18,Sim
+1791,PED-31ECE9,2026-04-12,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-04-18,2026-04-16,Sim
+1792,PED-320BD8,2026-04-12,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-04-18,2026-04-19,Não
+1793,PED-322AC7,2026-04-12,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-04-18,2026-04-19,Não
+1794,PED-3249B6,2026-04-13,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-04-18,2026-04-18,Sim
+1795,PED-3268A5,2026-04-13,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-04-18,2026-04-18,Sim
+1796,PED-328794,2026-04-13,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-04-20,2026-04-20,Sim
+1797,PED-32A683,2026-04-13,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-04-19,2026-04-19,Sim
+1798,PED-32C572,2026-04-13,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-04-18,2026-04-16,Sim
+1799,PED-32E461,2026-04-14,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-04-20,2026-04-19,Sim
+1800,PED-330350,2026-04-14,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-04-20,2026-04-21,Não
+1801,PED-33223F,2026-04-14,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-04-21,2026-04-21,Sim
+1802,PED-33412E,2026-04-14,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-04-20,2026-04-20,Sim
+1803,PED-33601D,2026-04-14,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-04-19,2026-04-18,Sim
+1804,PED-337F0C,2026-04-14,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-04-19,2026-04-18,Sim
+1805,PED-339DFB,2026-04-15,RJ,Niterói,Site,Cancelado,Sem envio,19.9,16.92,2026-04-22,,
+1806,PED-33BCEA,2026-04-15,SP,Campinas,WhatsApp,Entregue,Correios,0.0,18.7,2026-04-22,2026-04-22,Sim
+1807,PED-33DBD9,2026-04-15,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-04-21,2026-04-21,Sim
+1808,PED-33FAC8,2026-04-16,MG,Belo Horizonte,Site,Cancelado,Sem envio,0.0,18.7,2026-04-23,,
+1809,PED-3419B7,2026-04-16,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-04-23,2026-04-24,Não
+1810,PED-3438A6,2026-04-16,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-04-22,2026-04-22,Sim
+1811,PED-345795,2026-04-16,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-04-21,2026-04-19,Sim
+1812,PED-347684,2026-04-17,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-04-22,2026-04-23,Não
+1813,PED-349573,2026-04-17,RJ,Duque de Caxias,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-04-23,2026-04-23,Sim
+1814,PED-34B462,2026-04-17,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-04-23,2026-04-21,Sim
+1815,PED-34D351,2026-04-17,RS,Porto Alegre,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-04-22,2026-04-22,Sim
+1816,PED-34F240,2026-04-18,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-04-24,2026-04-24,Sim
+1817,PED-35112F,2026-04-18,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-04-24,2026-04-23,Sim
+1818,PED-35301E,2026-04-18,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-04-25,2026-04-26,Não
+1819,PED-354F0D,2026-04-18,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-04-25,2026-04-23,Sim
+1820,PED-356DFC,2026-04-18,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-04-25,2026-04-23,Sim
+1821,PED-358CEB,2026-04-19,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-04-25,2026-04-25,Sim
+1822,PED-35ABDA,2026-04-19,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-04-24,2026-04-25,Não
+1823,PED-35CAC9,2026-04-20,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-04-27,2026-04-25,Sim
+1824,PED-35E9B8,2026-04-20,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-04-25,2026-04-23,Sim
+1825,PED-3608A7,2026-04-20,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-04-26,2026-04-27,Não
+1826,PED-362796,2026-04-21,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-04-27,2026-04-27,Sim
+1827,PED-364685,2026-04-21,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-04-27,2026-04-27,Sim
+1828,PED-366574,2026-04-21,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-04-26,2026-04-25,Sim
+1829,PED-368463,2026-04-21,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-04-26,2026-04-26,Sim
+1830,PED-36A352,2026-04-21,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-04-28,2026-04-27,Sim
+1831,PED-36C241,2026-04-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-04-26,2026-04-26,Sim
+1832,PED-36E130,2026-04-23,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-04-30,2026-04-29,Sim
+1833,PED-37001F,2026-04-23,RJ,Belford Roxo,WhatsApp,Entregue,Correios,19.9,16.92,2026-04-29,2026-04-29,Sim
+1834,PED-371F0E,2026-04-23,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-04-29,2026-04-27,Sim
+1835,PED-373DFD,2026-04-23,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-04-28,2026-04-28,Sim
+1836,PED-375CEC,2026-04-23,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-04-30,2026-04-30,Sim
+1837,PED-377BDB,2026-04-23,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,19.9,16.92,2026-04-29,2026-04-30,Não
+1838,PED-379ACA,2026-04-24,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-04-29,2026-04-30,Não
+1839,PED-37B9B9,2026-04-25,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-01,2026-04-30,Sim
+1840,PED-37D8A8,2026-04-25,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-05-01,2026-05-01,Sim
+1841,PED-37F797,2026-04-26,MG,Belo Horizonte,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-05-03,2026-05-04,Não
+1842,PED-381686,2026-04-27,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-05-03,2026-05-02,Sim
+1843,PED-383575,2026-04-27,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-05-03,2026-05-02,Sim
+1844,PED-385464,2026-04-27,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-05-03,2026-05-03,Sim
+1845,PED-387353,2026-04-27,RS,Porto Alegre,Site,Entregue,Loggi,39.9,33.92,2026-05-03,2026-05-03,Sim
+1846,PED-389242,2026-04-28,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-05-05,2026-05-05,Sim
+1847,PED-38B131,2026-04-28,RJ,Niterói,WhatsApp,Entregue,Loggi,19.9,16.92,2026-05-03,2026-05-01,Sim
+1848,PED-38D020,2026-04-29,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-05-06,2026-05-05,Sim
+1849,PED-38EF0F,2026-04-29,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-05-04,2026-05-04,Sim
+1850,PED-390DFE,2026-04-29,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-05-06,2026-05-04,Sim
+1851,PED-392CED,2026-04-29,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-05-05,2026-05-05,Sim
+1852,PED-394BDC,2026-04-30,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-05-05,2026-05-06,Não
+1853,PED-396ACB,2026-04-30,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-05-06,2026-05-04,Sim
+1854,PED-3989BA,2026-05-01,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-05-08,2026-05-08,Sim
+1855,PED-39A8A9,2026-05-02,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-05-08,2026-05-06,Sim
+1856,PED-39C798,2026-05-02,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-05-07,2026-05-08,Não
+1857,PED-39E687,2026-05-02,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-05-09,2026-05-09,Sim
+1858,PED-3A0576,2026-05-02,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-05-08,2026-05-09,Não
+1859,PED-3A2465,2026-05-03,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-05-10,2026-05-08,Sim
+1860,PED-3A4354,2026-05-03,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-10,2026-05-08,Sim
+1861,PED-3A6243,2026-05-03,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-05-08,2026-05-06,Sim
+1862,PED-3A8132,2026-05-03,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-05-08,2026-05-08,Sim
+1863,PED-3AA021,2026-05-03,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-05-10,2026-05-10,Sim
+1864,PED-3ABF10,2026-05-04,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-05-09,2026-05-08,Sim
+1865,PED-3ADDFF,2026-05-04,MG,Belo Horizonte,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-05-10,2026-05-10,Sim
+1866,PED-3AFCEE,2026-05-06,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-05-11,2026-05-09,Sim
+1867,PED-3B1BDD,2026-05-06,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-05-12,2026-05-11,Sim
+1868,PED-3B3ACC,2026-05-06,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-05-12,2026-05-11,Sim
+1869,PED-3B59BB,2026-05-07,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-05-13,2026-05-13,Sim
+1870,PED-3B78AA,2026-05-07,SP,São Paulo,WhatsApp,Cancelado,Sem envio,0.0,18.7,2026-05-14,,
+1871,PED-3B9799,2026-05-07,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-05-13,2026-05-12,Sim
+1872,PED-3BB688,2026-05-07,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-05-14,2026-05-15,Não
+1873,PED-3BD577,2026-05-07,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-05-12,2026-05-10,Sim
+1874,PED-3BF466,2026-05-07,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-05-14,2026-05-12,Sim
+1875,PED-3C1355,2026-05-08,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-05-13,2026-05-12,Sim
+1876,PED-3C3244,2026-05-08,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-05-13,2026-05-12,Sim
+1877,PED-3C5133,2026-05-08,RJ,Belford Roxo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-14,2026-05-14,Sim
+1878,PED-3C7022,2026-05-09,BA,Salvador,WhatsApp,Entregue,Jadlog,39.9,33.92,2026-05-16,2026-05-16,Sim
+1879,PED-3C8F11,2026-05-09,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-05-16,2026-05-17,Não
+1880,PED-3CAE00,2026-05-09,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-05-16,2026-05-17,Não
+1881,PED-3CCCEF,2026-05-10,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-05-15,2026-05-16,Não
+1882,PED-3CEBDE,2026-05-11,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-05-16,2026-05-16,Sim
+1883,PED-3D0ACD,2026-05-11,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-05-16,2026-05-15,Sim
+1884,PED-3D29BC,2026-05-11,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-05-16,2026-05-16,Sim
+1885,PED-3D48AB,2026-05-11,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-05-16,2026-05-16,Sim
+1886,PED-3D679A,2026-05-12,PR,Curitiba,Site,Entregue,Loggi,39.9,33.92,2026-05-18,2026-05-17,Sim
+1887,PED-3D8689,2026-05-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-05-18,2026-05-17,Sim
+1888,PED-3DA578,2026-05-12,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-18,2026-05-18,Sim
+1889,PED-3DC467,2026-05-12,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-19,2026-05-19,Sim
+1890,PED-3DE356,2026-05-12,ES,Vitória,Site,Entregue,Correios,24.9,21.16,2026-05-18,2026-05-17,Sim
+1891,PED-3E0245,2026-05-13,ES,Vitória,Site,Entregue,Loggi,24.9,21.16,2026-05-19,2026-05-20,Não
+1892,PED-3E2134,2026-05-13,BA,Salvador,Site,Entregue,Loggi,39.9,33.92,2026-05-18,2026-05-18,Sim
+1893,PED-3E4023,2026-05-13,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-05-18,2026-05-16,Sim
+1894,PED-3E5F12,2026-05-14,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-05-19,2026-05-19,Sim
+1895,PED-3E7E01,2026-05-14,RS,Porto Alegre,Site,Entregue,Jadlog,39.9,33.92,2026-05-20,2026-05-20,Sim
+1896,PED-3E9CF0,2026-05-14,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-05-20,2026-05-20,Sim
+1897,PED-3EBBDF,2026-05-14,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-19,2026-05-19,Sim
+1898,PED-3EDACE,2026-05-15,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-05-21,2026-05-22,Não
+1899,PED-3EF9BD,2026-05-15,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-05-20,2026-05-20,Sim
+1900,PED-3F18AC,2026-05-15,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-05-20,2026-05-19,Sim
+1901,PED-3F379B,2026-05-16,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-05-21,2026-05-19,Sim
+1902,PED-3F568A,2026-05-16,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-05-21,2026-05-21,Sim
+1903,PED-3F7579,2026-05-17,ES,Vitória,Site,Entregue,Correios,24.9,21.16,2026-05-22,2026-05-22,Sim
+1904,PED-3F9468,2026-05-17,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-05-23,2026-05-24,Não
+1905,PED-3FB357,2026-05-17,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-05-22,2026-05-21,Sim
+1906,PED-3FD246,2026-05-17,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-05-23,2026-05-23,Sim
+1907,PED-3FF135,2026-05-18,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-05-25,2026-05-26,Não
+1908,PED-401024,2026-05-18,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-05-24,2026-05-24,Sim
+1909,PED-402F13,2026-05-19,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-05-26,2026-05-24,Sim
+1910,PED-404E02,2026-05-19,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-05-25,2026-05-25,Sim
+1911,PED-406CF1,2026-05-20,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-05-27,2026-05-26,Sim
+1912,PED-408BE0,2026-05-20,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-05-27,2026-05-25,Sim
+1913,PED-40AACF,2026-05-20,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-05-26,2026-05-26,Sim
+1914,PED-40C9BE,2026-05-20,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-05-27,2026-05-27,Sim
+1915,PED-40E8AD,2026-05-21,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-05-27,2026-05-26,Sim
+1916,PED-41079C,2026-05-21,SP,Campinas,WhatsApp,Cancelado,Sem envio,0.0,18.7,2026-05-28,,
+1917,PED-41268B,2026-05-21,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-05-28,,
+1918,PED-41457A,2026-05-21,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-05-26,2026-05-27,Não
+1919,PED-416469,2026-05-22,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-05-29,2026-05-29,Sim
+1920,PED-418358,2026-05-22,SP,São Paulo,WhatsApp,Entregue,Correios,24.9,21.16,2026-05-27,2026-05-28,Não
+1921,PED-41A247,2026-05-23,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-28,2026-05-27,Sim
+1922,PED-41C136,2026-05-23,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-05-28,2026-05-26,Sim
+1923,PED-41E025,2026-05-23,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-05-29,2026-05-27,Sim
+1924,PED-41FF14,2026-05-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-05-29,2026-05-29,Sim
+1925,PED-421E03,2026-05-24,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-05-31,2026-05-31,Sim
+1926,PED-423CF2,2026-05-24,PE,Recife,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-30,2026-05-30,Sim
+1927,PED-425BE1,2026-05-24,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-05-29,2026-05-30,Não
+1928,PED-427AD0,2026-05-24,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-05-29,2026-05-28,Sim
+1929,PED-4299BF,2026-05-24,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-29,2026-05-27,Sim
+1930,PED-42B8AE,2026-05-25,RJ,Duque de Caxias,Site,Cancelado,Sem envio,0.0,18.7,2026-06-01,,
+1931,PED-42D79D,2026-05-25,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-06-01,2026-05-30,Sim
+1932,PED-42F68C,2026-05-25,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-05-31,2026-05-29,Sim
+1933,PED-43157B,2026-05-25,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-05-30,2026-05-30,Sim
+1934,PED-43346A,2026-05-25,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-05-30,2026-05-31,Não
+1935,PED-435359,2026-05-26,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-06-01,2026-05-30,Sim
+1936,PED-437248,2026-05-26,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-06-01,2026-05-30,Sim
+1937,PED-439137,2026-05-26,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-05-31,2026-05-29,Sim
+1938,PED-43B026,2026-05-26,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-06-02,2026-06-03,Não
+1939,PED-43CF15,2026-05-26,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-06-02,2026-06-01,Sim
+1940,PED-43EE04,2026-05-27,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-06-01,2026-06-01,Sim
+1941,PED-440CF3,2026-05-27,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-06-01,2026-06-02,Não
+1942,PED-442BE2,2026-05-27,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-06-02,2026-06-01,Sim
+1943,PED-444AD1,2026-05-27,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-06-02,2026-05-31,Sim
+1944,PED-4469C0,2026-05-28,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-06-04,2026-06-04,Sim
+1945,PED-4488AF,2026-05-28,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-06-02,2026-06-03,Não
+1946,PED-44A79E,2026-05-29,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-06-04,2026-06-05,Não
+1947,PED-44C68D,2026-05-29,ES,Vitória,WhatsApp,Cancelado,Sem envio,24.9,21.16,2026-06-05,,
+1948,PED-44E57C,2026-05-29,BA,Salvador,Site,Entregue,Correios,39.9,33.92,2026-06-03,2026-06-02,Sim
+1949,PED-45046B,2026-05-30,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-06-05,2026-06-06,Não
+1950,PED-45235A,2026-05-30,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-06-05,2026-06-05,Sim
+1951,PED-454249,2026-05-30,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-06-05,2026-06-05,Sim
+1952,PED-456138,2026-05-31,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-06-06,2026-06-06,Sim
+1953,PED-458027,2026-05-31,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-06-05,2026-06-05,Sim
+1954,PED-459F16,2026-05-31,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-06-05,2026-06-04,Sim
+1955,PED-45BE05,2026-06-01,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-06-08,2026-06-07,Sim
+1956,PED-45DCF4,2026-06-01,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-06-08,2026-06-09,Não
+1957,PED-45FBE3,2026-06-01,RJ,Belford Roxo,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-06-07,2026-06-07,Sim
+1958,PED-461AD2,2026-06-02,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-06-09,2026-06-09,Sim
+1959,PED-4639C1,2026-06-02,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-06-08,2026-06-08,Sim
+1960,PED-4658B0,2026-06-03,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-06-09,2026-06-09,Sim
+1961,PED-46779F,2026-06-03,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-06-10,2026-06-09,Sim
+1962,PED-46968E,2026-06-03,RS,Porto Alegre,Site,Entregue,Loggi,39.9,33.92,2026-06-08,2026-06-06,Sim
+1963,PED-46B57D,2026-06-03,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-06-10,2026-06-10,Sim
+1964,PED-46D46C,2026-06-03,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-06-08,2026-06-08,Sim
+1965,PED-46F35B,2026-06-04,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-06-09,2026-06-07,Sim
+1966,PED-47124A,2026-06-04,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-06-11,2026-06-11,Sim
+1967,PED-473139,2026-06-04,MG,Belo Horizonte,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-06-10,2026-06-10,Sim
+1968,PED-475028,2026-06-04,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-06-11,2026-06-11,Sim
+1969,PED-476F17,2026-06-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-06-12,2026-06-11,Sim
+1970,PED-478E06,2026-06-05,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-06-12,2026-06-11,Sim
+1971,PED-47ACF5,2026-06-06,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-06-13,2026-06-14,Não
+1972,PED-47CBE4,2026-06-06,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-06-11,2026-06-09,Sim
+1973,PED-47EAD3,2026-06-06,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-06-11,2026-06-11,Sim
+1974,PED-4809C2,2026-06-06,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-06-12,2026-06-10,Sim
+1975,PED-4828B1,2026-06-07,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-06-14,2026-06-15,Não
+1976,PED-4847A0,2026-06-07,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-06-12,2026-06-10,Sim
+1977,PED-48668F,2026-06-08,SP,Campinas,Site,Entregue,Correios,24.9,21.16,2026-06-13,2026-06-14,Não
+1978,PED-48857E,2026-06-08,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-06-15,2026-06-15,Sim
+1979,PED-48A46D,2026-06-08,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-06-14,2026-06-12,Sim
+1980,PED-48C35C,2026-06-09,RJ,Niterói,Site,Cancelado,Sem envio,0.0,18.7,2026-06-16,,
+1981,PED-48E24B,2026-06-09,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-06-15,2026-06-15,Sim
+1982,PED-49013A,2026-06-10,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-06-15,2026-06-15,Sim
+1983,PED-492029,2026-06-10,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-06-15,2026-06-15,Sim
+1984,PED-493F18,2026-06-10,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-06-17,2026-06-17,Sim
+1985,PED-495E07,2026-06-10,PE,Recife,Site,Cancelado,Sem envio,0.0,18.7,2026-06-17,,
+1986,PED-497CF6,2026-06-11,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-06-17,2026-06-16,Sim
+1987,PED-499BE5,2026-06-11,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-06-18,2026-06-17,Sim
+1988,PED-49BAD4,2026-06-12,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-06-18,2026-06-16,Sim
+1989,PED-49D9C3,2026-06-12,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-06-18,2026-06-16,Sim
+1990,PED-49F8B2,2026-06-12,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-06-19,2026-06-19,Sim
+1991,PED-4A17A1,2026-06-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-06-17,2026-06-15,Sim
+1992,PED-4A3690,2026-06-13,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-06-18,2026-06-18,Sim
+1993,PED-4A557F,2026-06-13,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-06-19,2026-06-19,Sim
+1994,PED-4A746E,2026-06-14,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-06-21,,
+1995,PED-4A935D,2026-06-14,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-06-21,2026-06-20,Sim
+1996,PED-4AB24C,2026-06-14,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-06-20,2026-06-18,Sim
+1997,PED-4AD13B,2026-06-14,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-06-20,2026-06-19,Sim
+1998,PED-4AF02A,2026-06-15,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-06-22,2026-06-22,Sim
+1999,PED-4B0F19,2026-06-15,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-06-20,2026-06-20,Sim
+2000,PED-4B2E08,2026-06-15,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-06-22,2026-06-22,Sim
+2001,PED-4B4CF7,2026-06-15,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-06-22,2026-06-20,Sim
+2002,PED-4B6BE6,2026-06-16,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-06-21,2026-06-22,Não
+2003,PED-4B8AD5,2026-06-16,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-06-23,2026-06-22,Sim
+2004,PED-4BA9C4,2026-06-16,SP,São Paulo,WhatsApp,Entregue,Correios,24.9,21.16,2026-06-23,2026-06-23,Sim
+2005,PED-4BC8B3,2026-06-17,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-06-22,2026-06-20,Sim
+2006,PED-4BE7A2,2026-06-17,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-06-23,2026-06-23,Sim
+2007,PED-4C0691,2026-06-18,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-06-23,2026-06-23,Sim
+2008,PED-4C2580,2026-06-18,BA,Salvador,WhatsApp,Entregue,Loggi,0.0,18.7,2026-06-23,2026-06-21,Sim
+2009,PED-4C446F,2026-06-18,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-06-25,2026-06-25,Sim
+2010,PED-4C635E,2026-06-18,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-06-25,2026-06-25,Sim
+2011,PED-4C824D,2026-06-18,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-06-24,2026-06-24,Sim
+2012,PED-4CA13C,2026-06-20,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-06-25,2026-06-23,Sim
+2013,PED-4CC02B,2026-06-20,SP,São Paulo,Site,Cancelado,Sem envio,0.0,18.7,2026-06-27,,
+2014,PED-4CDF1A,2026-06-20,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-06-25,2026-06-25,Sim
+2015,PED-4CFE09,2026-06-21,RS,Porto Alegre,Site,Entregue,Correios,39.9,33.92,2026-06-28,2026-06-29,Não
+2016,PED-4D1CF8,2026-06-21,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-06-28,2026-06-28,Sim
+2017,PED-4D3BE7,2026-06-21,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-06-27,2026-06-27,Sim
+2018,PED-4D5AD6,2026-06-21,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-06-27,2026-06-27,Sim
+2019,PED-4D79C5,2026-06-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-06-26,2026-06-25,Sim
+2020,PED-4D98B4,2026-06-21,RS,Porto Alegre,Site,Entregue,Loggi,39.9,33.92,2026-06-27,2026-06-25,Sim
+2021,PED-4DB7A3,2026-06-21,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-06-28,2026-06-28,Sim
+2022,PED-4DD692,2026-06-22,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-06-28,2026-06-28,Sim
+2023,PED-4DF581,2026-06-22,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-06-28,2026-06-27,Sim
+2024,PED-4E1470,2026-06-22,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-06-29,2026-06-29,Sim
+2025,PED-4E335F,2026-06-23,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-06-29,2026-06-29,Sim
+2026,PED-4E524E,2026-06-23,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-06-28,2026-06-28,Sim
+2027,PED-4E713D,2026-06-23,SP,São Paulo,WhatsApp,Cancelado,Sem envio,0.0,18.7,2026-06-30,,
+2028,PED-4E902C,2026-06-23,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-06-28,2026-06-26,Sim
+2029,PED-4EAF1B,2026-06-23,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-06-28,2026-06-26,Sim
+2030,PED-4ECE0A,2026-06-23,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-06-28,2026-06-29,Não
+2031,PED-4EECF9,2026-06-24,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-06-29,2026-06-29,Sim
+2032,PED-4F0BE8,2026-06-24,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-06-29,2026-06-29,Sim
+2033,PED-4F2AD7,2026-06-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-01,2026-06-29,Sim
+2034,PED-4F49C6,2026-06-24,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-07-01,2026-07-02,Não
+2035,PED-4F68B5,2026-06-25,RS,Porto Alegre,Site,Entregue,Loggi,0.0,18.7,2026-07-01,2026-07-01,Sim
+2036,PED-4F87A4,2026-06-25,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-06-30,2026-07-01,Não
+2037,PED-4FA693,2026-06-25,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-06-30,2026-06-30,Sim
+2038,PED-4FC582,2026-06-25,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-06-30,2026-06-30,Sim
+2039,PED-4FE471,2026-06-26,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-07-02,2026-07-02,Sim
+2040,PED-500360,2026-06-26,ES,Vitória,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-07-01,2026-07-02,Não
+2041,PED-50224F,2026-06-26,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-07-03,2026-07-03,Sim
+2042,PED-50413E,2026-06-27,PR,Curitiba,Site,Entregue,Loggi,39.9,33.92,2026-07-02,2026-07-02,Sim
+2043,PED-50602D,2026-06-27,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-07-03,2026-07-02,Sim
+2044,PED-507F1C,2026-06-27,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-07-02,2026-07-02,Sim
+2045,PED-509E0B,2026-06-27,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-07-02,2026-07-01,Sim
+2046,PED-50BCFA,2026-06-28,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-07-05,2026-07-05,Sim
+2047,PED-50DBE9,2026-06-28,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-07-05,2026-07-06,Não
+2048,PED-50FAD8,2026-06-28,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-03,2026-07-02,Sim
+2049,PED-5119C7,2026-06-28,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-07-05,2026-07-05,Sim
+2050,PED-5138B6,2026-06-28,MG,Belo Horizonte,WhatsApp,Entregue,Correios,24.9,21.16,2026-07-03,2026-07-03,Sim
+2051,PED-5157A5,2026-06-29,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-07-06,2026-07-07,Não
+2052,PED-517694,2026-06-29,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-07-05,2026-07-04,Sim
+2053,PED-519583,2026-06-29,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-07-05,2026-07-03,Sim
+2054,PED-51B472,2026-06-29,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-07-05,2026-07-04,Sim
+2055,PED-51D361,2026-06-29,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-07-06,2026-07-06,Sim
+2056,PED-51F250,2026-06-29,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-07-06,2026-07-04,Sim
+2057,PED-52113F,2026-06-30,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-07-05,2026-07-06,Não
+2058,PED-52302E,2026-06-30,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-07,2026-07-08,Não
+2059,PED-524F1D,2026-06-30,ES,Vitória,Site,Entregue,Loggi,24.9,21.16,2026-07-05,2026-07-05,Sim
+2060,PED-526E0C,2026-06-30,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-07-07,2026-07-07,Sim
+2061,PED-528CFB,2026-06-30,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-07-05,2026-07-05,Sim
+2062,PED-52ABEA,2026-06-30,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-05,2026-07-03,Sim
+2063,PED-52CAD9,2026-07-01,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-07-08,2026-07-08,Sim
+2064,PED-52E9C8,2026-07-01,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,0.0,18.7,2026-07-08,2026-07-07,Sim
+2065,PED-5308B7,2026-07-01,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-07-08,2026-07-08,Sim
+2066,PED-5327A6,2026-07-01,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-07-07,2026-07-05,Sim
+2067,PED-534695,2026-07-02,RJ,Rio de Janeiro,WhatsApp,Cancelado,Sem envio,0.0,18.7,2026-07-09,,
+2068,PED-536584,2026-07-02,ES,Vitória,WhatsApp,Entregue,Loggi,0.0,18.7,2026-07-08,2026-07-08,Sim
+2069,PED-538473,2026-07-02,PE,Recife,Site,Entregue,Jadlog,39.9,33.92,2026-07-08,2026-07-06,Sim
+2070,PED-53A362,2026-07-03,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-07-08,2026-07-08,Sim
+2071,PED-53C251,2026-07-03,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-07-10,2026-07-08,Sim
+2072,PED-53E140,2026-07-03,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-07-08,2026-07-08,Sim
+2073,PED-54002F,2026-07-03,ES,Vitória,WhatsApp,Entregue,Loggi,24.9,21.16,2026-07-08,2026-07-07,Sim
+2074,PED-541F1E,2026-07-04,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-11,2026-07-11,Sim
+2075,PED-543E0D,2026-07-04,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-07-11,2026-07-12,Não
+2076,PED-545CFC,2026-07-04,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,19.9,16.92,2026-07-10,2026-07-11,Não
+2077,PED-547BEB,2026-07-04,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-07-11,2026-07-11,Sim
+2078,PED-549ADA,2026-07-04,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-07-10,2026-07-10,Sim
+2079,PED-54B9C9,2026-07-05,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-07-10,2026-07-11,Não
+2080,PED-54D8B8,2026-07-05,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-07-10,2026-07-08,Sim
+2081,PED-54F7A7,2026-07-05,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-07-12,2026-07-12,Sim
+2082,PED-551696,2026-07-05,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-07-12,2026-07-10,Sim
+2083,PED-553585,2026-07-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-10,2026-07-11,Não
+2084,PED-555474,2026-07-05,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-12,2026-07-12,Sim
+2085,PED-557363,2026-07-06,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-07-11,2026-07-11,Sim
+2086,PED-559252,2026-07-06,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-07-11,2026-07-11,Sim
+2087,PED-55B141,2026-07-06,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-07-13,2026-07-14,Não
+2088,PED-55D030,2026-07-06,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-07-13,2026-07-13,Sim
+2089,PED-55EF1F,2026-07-07,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-07-14,2026-07-14,Sim
+2090,PED-560E0E,2026-07-07,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-07-13,2026-07-11,Sim
+2091,PED-562CFD,2026-07-07,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-07-12,2026-07-12,Sim
+2092,PED-564BEC,2026-07-08,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-15,2026-07-15,Sim
+2093,PED-566ADB,2026-07-08,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-07-13,2026-07-13,Sim
+2094,PED-5689CA,2026-07-08,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-07-15,2026-07-15,Sim
+2095,PED-56A8B9,2026-07-08,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-07-15,2026-07-15,Sim
+2096,PED-56C7A8,2026-07-09,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-15,2026-07-14,Sim
+2097,PED-56E697,2026-07-09,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-07-14,2026-07-14,Sim
+2098,PED-570586,2026-07-09,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-07-16,2026-07-16,Sim
+2099,PED-572475,2026-07-10,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-07-16,2026-07-15,Sim
+2100,PED-574364,2026-07-10,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-15,2026-07-16,Não
+2101,PED-576253,2026-07-10,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-07-16,2026-07-16,Sim
+2102,PED-578142,2026-07-10,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-07-17,2026-07-16,Sim
+2103,PED-57A031,2026-07-10,SP,Campinas,Site,Entregue,Correios,24.9,21.16,2026-07-15,2026-07-15,Sim
+2104,PED-57BF20,2026-07-11,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-07-17,2026-07-18,Não
+2105,PED-57DE0F,2026-07-11,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-07-17,2026-07-15,Sim
+2106,PED-57FCFE,2026-07-11,RS,Porto Alegre,Site,Entregue,Loggi,39.9,33.92,2026-07-16,2026-07-17,Não
+2107,PED-581BED,2026-07-12,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-17,2026-07-15,Sim
+2108,PED-583ADC,2026-07-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-19,2026-07-19,Sim
+2109,PED-5859CB,2026-07-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-18,2026-07-18,Sim
+2110,PED-5878BA,2026-07-12,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-07-17,2026-07-18,Não
+2111,PED-5897A9,2026-07-12,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-07-18,2026-07-16,Sim
+2112,PED-58B698,2026-07-13,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-07-19,2026-07-20,Não
+2113,PED-58D587,2026-07-14,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-07-20,2026-07-20,Sim
+2114,PED-58F476,2026-07-14,RJ,Niterói,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-07-20,2026-07-21,Não
+2115,PED-591365,2026-07-14,PE,Recife,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-07-19,2026-07-18,Sim
+2116,PED-593254,2026-07-14,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-07-20,2026-07-20,Sim
+2117,PED-595143,2026-07-15,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,0.0,18.7,2026-07-21,2026-07-21,Sim
+2118,PED-597032,2026-07-15,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-07-22,2026-07-20,Sim
+2119,PED-598F21,2026-07-15,BA,Salvador,Site,Cancelado,Sem envio,0.0,18.7,2026-07-22,,
+2120,PED-59AE10,2026-07-16,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-07-23,2026-07-24,Não
+2121,PED-59CCFF,2026-07-16,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-07-22,2026-07-21,Sim
+2122,PED-59EBEE,2026-07-17,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-23,2026-07-21,Sim
+2123,PED-5A0ADD,2026-07-17,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-23,2026-07-24,Não
+2124,PED-5A29CC,2026-07-17,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-07-24,2026-07-24,Sim
+2125,PED-5A48BB,2026-07-17,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-07-22,2026-07-22,Sim
+2126,PED-5A67AA,2026-07-17,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-07-23,2026-07-23,Sim
+2127,PED-5A8699,2026-07-18,SP,Campinas,Site,Cancelado,Sem envio,0.0,18.7,2026-07-25,,
+2128,PED-5AA588,2026-07-18,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-07-24,2026-07-22,Sim
+2129,PED-5AC477,2026-07-19,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-07-25,2026-07-25,Sim
+2130,PED-5AE366,2026-07-19,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-07-26,2026-07-26,Sim
+2131,PED-5B0255,2026-07-19,ES,Vitória,Site,Entregue,Correios,24.9,21.16,2026-07-25,2026-07-24,Sim
+2132,PED-5B2144,2026-07-20,SP,São Paulo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-07-27,2026-07-27,Sim
+2133,PED-5B4033,2026-07-20,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-07-26,2026-07-27,Não
+2134,PED-5B5F22,2026-07-20,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-27,2026-07-28,Não
+2135,PED-5B7E11,2026-07-20,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-07-27,2026-07-27,Sim
+2136,PED-5B9D00,2026-07-21,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-07-27,2026-07-26,Sim
+2137,PED-5BBBEF,2026-07-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-26,2026-07-25,Sim
+2138,PED-5BDADE,2026-07-21,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-07-28,2026-07-28,Sim
+2139,PED-5BF9CD,2026-07-21,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-07-27,2026-07-28,Não
+2140,PED-5C18BC,2026-07-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-07-26,2026-07-25,Sim
+2141,PED-5C37AB,2026-07-21,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-07-28,2026-07-27,Sim
+2142,PED-5C569A,2026-07-22,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-07-29,2026-07-28,Sim
+2143,PED-5C7589,2026-07-22,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-07-29,2026-07-30,Não
+2144,PED-5C9478,2026-07-22,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-07-27,2026-07-27,Sim
+2145,PED-5CB367,2026-07-23,ES,Vitória,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-07-28,2026-07-28,Sim
+2146,PED-5CD256,2026-07-23,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-29,2026-07-28,Sim
+2147,PED-5CF145,2026-07-24,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-31,2026-07-29,Sim
+2148,PED-5D1034,2026-07-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-07-30,2026-07-30,Sim
+2149,PED-5D2F23,2026-07-24,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-07-30,2026-07-30,Sim
+2150,PED-5D4E12,2026-07-24,RS,Porto Alegre,Site,Entregue,Loggi,0.0,18.7,2026-07-31,2026-07-30,Sim
+2151,PED-5D6D01,2026-07-24,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-07-30,2026-07-29,Sim
+2152,PED-5D8BF0,2026-07-24,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-07-29,2026-07-29,Sim
+2153,PED-5DAADF,2026-07-25,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-08-01,2026-08-02,Não
+2154,PED-5DC9CE,2026-07-25,PR,Curitiba,Site,Entregue,Correios,39.9,33.92,2026-08-01,2026-07-31,Sim
+2155,PED-5DE8BD,2026-07-26,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-07-31,2026-07-31,Sim
+2156,PED-5E07AC,2026-07-26,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-08-01,2026-07-30,Sim
+2157,PED-5E269B,2026-07-26,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-08-02,2026-08-03,Não
+2158,PED-5E458A,2026-07-26,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-07-31,2026-07-29,Sim
+2159,PED-5E6479,2026-07-26,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-08-01,2026-08-01,Sim
+2160,PED-5E8368,2026-07-26,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-08-01,2026-08-01,Sim
+2161,PED-5EA257,2026-07-27,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-08-03,2026-08-01,Sim
+2162,PED-5EC146,2026-07-27,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-08-03,2026-08-01,Sim
+2163,PED-5EE035,2026-07-27,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-08-01,2026-07-30,Sim
+2164,PED-5EFF24,2026-07-28,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-08-02,2026-07-31,Sim
+2165,PED-5F1E13,2026-07-28,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-08-02,2026-08-01,Sim
+2166,PED-5F3D02,2026-07-28,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2026-08-03,2026-08-04,Não
+2167,PED-5F5BF1,2026-07-28,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-08-02,2026-08-01,Sim
+2168,PED-5F7AE0,2026-07-29,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-08-03,2026-08-04,Não
+2169,PED-5F99CF,2026-07-29,RJ,Belford Roxo,WhatsApp,Cancelado,Sem envio,19.9,16.92,2026-08-05,,
+2170,PED-5FB8BE,2026-07-29,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-08-05,2026-08-04,Sim
+2171,PED-5FD7AD,2026-07-30,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-08-06,2026-08-04,Sim
+2172,PED-5FF69C,2026-07-30,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-08-06,2026-08-05,Sim
+2173,PED-60158B,2026-07-30,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-08-06,2026-08-04,Sim
+2174,PED-60347A,2026-07-30,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-08-06,2026-08-06,Sim
+2175,PED-605369,2026-07-30,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2026-08-04,2026-08-05,Não
+2176,PED-607258,2026-07-31,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-08-06,2026-08-07,Não
+2177,PED-609147,2026-07-31,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-08-07,2026-08-08,Não
+2178,PED-60B036,2026-07-31,BA,Salvador,Site,Entregue,Loggi,39.9,33.92,2026-08-07,2026-08-06,Sim
+2179,PED-60CF25,2026-07-31,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-08-05,2026-08-05,Sim
+2180,PED-60EE14,2026-07-31,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-08-05,2026-08-05,Sim
+2181,PED-610D03,2026-08-01,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-08-08,2026-08-07,Sim
+2182,PED-612BF2,2026-08-01,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-08-08,2026-08-08,Sim
+2183,PED-614AE1,2026-08-02,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-08-09,2026-08-10,Não
+2184,PED-6169D0,2026-08-02,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-08-07,2026-08-08,Não
+2185,PED-6188BF,2026-08-02,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-08-09,2026-08-08,Sim
+2186,PED-61A7AE,2026-08-02,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-08-07,2026-08-07,Sim
+2187,PED-61C69D,2026-08-02,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-08-07,2026-08-08,Não
+2188,PED-61E58C,2026-08-03,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-08-08,2026-08-08,Sim
+2189,PED-62047B,2026-08-03,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-08-08,2026-08-06,Sim
+2190,PED-62236A,2026-08-03,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-08-08,2026-08-06,Sim
+2191,PED-624259,2026-08-04,SP,São Paulo,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-08-10,2026-08-11,Não
+2192,PED-626148,2026-08-04,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-08-11,2026-08-12,Não
+2193,PED-628037,2026-08-04,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-08-09,2026-08-08,Sim
+2194,PED-629F26,2026-08-04,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-08-10,2026-08-08,Sim
+2195,PED-62BE15,2026-08-04,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-08-11,2026-08-09,Sim
+2196,PED-62DD04,2026-08-05,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-08-10,2026-08-08,Sim
+2197,PED-62FBF3,2026-08-05,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-08-12,2026-08-13,Não
+2198,PED-631AE2,2026-08-05,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-08-12,2026-08-11,Sim
+2199,PED-6339D1,2026-08-05,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-08-11,2026-08-10,Sim
+2200,PED-6358C0,2026-08-05,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-08-12,2026-08-13,Não
+2201,PED-6377AF,2026-08-07,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-08-14,2026-08-12,Sim
+2202,PED-63969E,2026-08-08,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-08-13,2026-08-11,Sim
+2203,PED-63B58D,2026-08-08,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-08-13,2026-08-11,Sim
+2204,PED-63D47C,2026-08-08,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-08-13,2026-08-13,Sim
+2205,PED-63F36B,2026-08-08,RJ,Niterói,WhatsApp,Entregue,Correios,19.9,16.92,2026-08-13,2026-08-12,Sim
+2206,PED-64125A,2026-08-08,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-08-14,2026-08-14,Sim
+2207,PED-643149,2026-08-08,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-08-14,2026-08-15,Não
+2208,PED-645038,2026-08-08,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-08-13,2026-08-12,Sim
+2209,PED-646F27,2026-08-09,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-08-15,2026-08-14,Sim
+2210,PED-648E16,2026-08-09,PR,Curitiba,WhatsApp,Entregue,Correios,0.0,18.7,2026-08-16,2026-08-14,Sim
+2211,PED-64AD05,2026-08-09,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-08-15,2026-08-15,Sim
+2212,PED-64CBF4,2026-08-09,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-08-14,2026-08-14,Sim
+2213,PED-64EAE3,2026-08-10,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-08-17,2026-08-17,Sim
+2214,PED-6509D2,2026-08-10,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-08-16,2026-08-15,Sim
+2215,PED-6528C1,2026-08-10,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-08-15,2026-08-15,Sim
+2216,PED-6547B0,2026-08-10,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-08-17,2026-08-15,Sim
+2217,PED-65669F,2026-08-10,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-08-16,2026-08-17,Não
+2218,PED-65858E,2026-08-11,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-08-18,2026-08-19,Não
+2219,PED-65A47D,2026-08-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-08-17,2026-08-18,Não
+2220,PED-65C36C,2026-08-12,RS,Porto Alegre,WhatsApp,Entregue,Loggi,0.0,18.7,2026-08-17,2026-08-18,Não
+2221,PED-65E25B,2026-08-12,PE,Recife,WhatsApp,Entregue,Correios,0.0,18.7,2026-08-18,2026-08-17,Sim
+2222,PED-66014A,2026-08-12,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-08-18,2026-08-18,Sim
+2223,PED-662039,2026-08-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-08-18,2026-08-17,Sim
+2224,PED-663F28,2026-08-12,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-08-18,2026-08-18,Sim
+2225,PED-665E17,2026-08-13,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-08-18,2026-08-19,Não
+2226,PED-667D06,2026-08-13,ES,Vitória,Site,Entregue,Jadlog,24.9,21.16,2026-08-20,2026-08-21,Não
+2227,PED-669BF5,2026-08-13,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-08-19,2026-08-20,Não
+2228,PED-66BAE4,2026-08-13,SP,São Paulo,WhatsApp,Entregue,Correios,24.9,21.16,2026-08-20,2026-08-21,Não
+2229,PED-66D9D3,2026-08-13,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-08-20,2026-08-18,Sim
+2230,PED-66F8C2,2026-08-14,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-08-19,2026-08-18,Sim
+2231,PED-6717B1,2026-08-14,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-08-19,2026-08-19,Sim
+2232,PED-6736A0,2026-08-14,RJ,Belford Roxo,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-08-19,2026-08-18,Sim
+2233,PED-67558F,2026-08-14,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-08-21,2026-08-21,Sim
+2234,PED-67747E,2026-08-14,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-08-20,2026-08-20,Sim
+2235,PED-67936D,2026-08-15,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-08-20,2026-08-18,Sim
+2236,PED-67B25C,2026-08-15,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-08-22,2026-08-21,Sim
+2237,PED-67D14B,2026-08-15,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-08-20,2026-08-21,Não
+2238,PED-67F03A,2026-08-15,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-08-22,2026-08-23,Não
+2239,PED-680F29,2026-08-16,PE,Recife,WhatsApp,Entregue,Jadlog,39.9,33.92,2026-08-21,2026-08-20,Sim
+2240,PED-682E18,2026-08-16,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-08-23,2026-08-23,Sim
+2241,PED-684D07,2026-08-17,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-08-24,2026-08-24,Sim
+2242,PED-686BF6,2026-08-17,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-08-24,2026-08-24,Sim
+2243,PED-688AE5,2026-08-17,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-08-22,2026-08-22,Sim
+2244,PED-68A9D4,2026-08-17,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-08-22,2026-08-23,Não
+2245,PED-68C8C3,2026-08-19,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-08-24,2026-08-24,Sim
+2246,PED-68E7B2,2026-08-19,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-08-25,2026-08-25,Sim
+2247,PED-6906A1,2026-08-20,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-08-25,2026-08-23,Sim
+2248,PED-692590,2026-08-20,BA,Salvador,Site,Entregue,Loggi,39.9,33.92,2026-08-27,2026-08-28,Não
+2249,PED-69447F,2026-08-20,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-08-26,2026-08-24,Sim
+2250,PED-69636E,2026-08-20,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,24.9,21.16,2026-08-25,2026-08-26,Não
+2251,PED-69825D,2026-08-20,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-08-27,2026-08-26,Sim
+2252,PED-69A14C,2026-08-21,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-08-26,2026-08-24,Sim
+2253,PED-69C03B,2026-08-21,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-08-27,2026-08-27,Sim
+2254,PED-69DF2A,2026-08-22,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-08-27,2026-08-25,Sim
+2255,PED-69FE19,2026-08-22,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-08-27,2026-08-27,Sim
+2256,PED-6A1D08,2026-08-22,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-08-28,2026-08-28,Sim
+2257,PED-6A3BF7,2026-08-23,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-08-28,2026-08-26,Sim
+2258,PED-6A5AE6,2026-08-23,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-08-28,2026-08-27,Sim
+2259,PED-6A79D5,2026-08-23,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-08-28,2026-08-26,Sim
+2260,PED-6A98C4,2026-08-24,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-08-30,2026-08-30,Sim
+2261,PED-6AB7B3,2026-08-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-08-29,2026-08-27,Sim
+2262,PED-6AD6A2,2026-08-24,SP,Campinas,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-08-31,2026-08-30,Sim
+2263,PED-6AF591,2026-08-24,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-08-30,2026-08-28,Sim
+2264,PED-6B1480,2026-08-25,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-08-31,2026-08-29,Sim
+2265,PED-6B336F,2026-08-25,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-09-01,2026-08-31,Sim
+2266,PED-6B525E,2026-08-25,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-08-30,2026-08-31,Não
+2267,PED-6B714D,2026-08-25,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-08-30,2026-08-28,Sim
+2268,PED-6B903C,2026-08-25,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-08-30,2026-08-30,Sim
+2269,PED-6BAF2B,2026-08-26,PE,Recife,WhatsApp,Entregue,Correios,0.0,18.7,2026-09-02,2026-09-02,Sim
+2270,PED-6BCE1A,2026-08-26,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-02,2026-09-03,Não
+2271,PED-6BED09,2026-08-26,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-09-01,2026-08-31,Sim
+2272,PED-6C0BF8,2026-08-27,RS,Porto Alegre,WhatsApp,Entregue,Correios,39.9,33.92,2026-09-01,2026-08-31,Sim
+2273,PED-6C2AE7,2026-08-27,RS,Porto Alegre,Site,Entregue,Correios,39.9,33.92,2026-09-03,2026-09-03,Sim
+2274,PED-6C49D6,2026-08-27,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-09-02,2026-09-01,Sim
+2275,PED-6C68C5,2026-08-27,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-09-02,2026-09-02,Sim
+2276,PED-6C87B4,2026-08-28,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-09-04,2026-09-03,Sim
+2277,PED-6CA6A3,2026-08-28,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-09-04,2026-09-04,Sim
+2278,PED-6CC592,2026-08-28,ES,Vitória,Site,Entregue,Correios,24.9,21.16,2026-09-02,2026-09-02,Sim
+2279,PED-6CE481,2026-08-29,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-09-05,2026-09-05,Sim
+2280,PED-6D0370,2026-08-29,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-09-04,2026-09-03,Sim
+2281,PED-6D225F,2026-08-29,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,0.0,18.7,2026-09-04,2026-09-03,Sim
+2282,PED-6D414E,2026-08-29,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-05,2026-09-06,Não
+2283,PED-6D603D,2026-08-29,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-09-04,2026-09-02,Sim
+2284,PED-6D7F2C,2026-08-30,RJ,Belford Roxo,WhatsApp,Entregue,Correios,19.9,16.92,2026-09-06,2026-09-06,Sim
+2285,PED-6D9E1B,2026-08-30,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-09-06,2026-09-04,Sim
+2286,PED-6DBD0A,2026-08-30,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-09-06,2026-09-06,Sim
+2287,PED-6DDBF9,2026-08-30,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-09-04,2026-09-04,Sim
+2288,PED-6DFAE8,2026-08-31,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-09-06,2026-09-06,Sim
+2289,PED-6E19D7,2026-08-31,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-09-05,2026-09-03,Sim
+2290,PED-6E38C6,2026-08-31,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-09-06,2026-09-06,Sim
+2291,PED-6E57B5,2026-09-01,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-09-08,2026-09-09,Não
+2292,PED-6E76A4,2026-09-01,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-09-06,2026-09-04,Sim
+2293,PED-6E9593,2026-09-01,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-09-07,2026-09-08,Não
+2294,PED-6EB482,2026-09-02,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-09-08,2026-09-06,Sim
+2295,PED-6ED371,2026-09-02,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-09-09,2026-09-07,Sim
+2296,PED-6EF260,2026-09-02,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-09-08,2026-09-06,Sim
+2297,PED-6F114F,2026-09-03,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-09-09,2026-09-09,Sim
+2298,PED-6F303E,2026-09-04,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-09-09,2026-09-07,Sim
+2299,PED-6F4F2D,2026-09-04,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-09-09,2026-09-10,Não
+2300,PED-6F6E1C,2026-09-04,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-09-11,2026-09-12,Não
+2301,PED-6F8D0B,2026-09-05,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-09-10,2026-09-10,Sim
+2302,PED-6FABFA,2026-09-05,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-09-11,2026-09-11,Sim
+2303,PED-6FCAE9,2026-09-05,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-09-11,2026-09-09,Sim
+2304,PED-6FE9D8,2026-09-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-09-10,2026-09-09,Sim
+2305,PED-7008C7,2026-09-06,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-09-12,2026-09-12,Sim
+2306,PED-7027B6,2026-09-06,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-09-11,2026-09-12,Não
+2307,PED-7046A5,2026-09-06,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-09-13,2026-09-13,Sim
+2308,PED-706594,2026-09-06,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-09-11,2026-09-11,Sim
+2309,PED-708483,2026-09-06,BA,Salvador,Site,Entregue,Correios,0.0,18.7,2026-09-11,2026-09-10,Sim
+2310,PED-70A372,2026-09-07,RS,Porto Alegre,Site,Entregue,Jadlog,39.9,33.92,2026-09-14,2026-09-15,Não
+2311,PED-70C261,2026-09-07,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,19.9,16.92,2026-09-12,2026-09-13,Não
+2312,PED-70E150,2026-09-08,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-09-13,2026-09-12,Sim
+2313,PED-71003F,2026-09-08,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-09-14,2026-09-12,Sim
+2314,PED-711F2E,2026-09-08,PE,Recife,WhatsApp,Entregue,Correios,39.9,33.92,2026-09-14,2026-09-12,Sim
+2315,PED-713E1D,2026-09-09,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-15,2026-09-13,Sim
+2316,PED-715D0C,2026-09-09,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-09-15,2026-09-13,Sim
+2317,PED-717BFB,2026-09-09,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-09-16,2026-09-16,Sim
+2318,PED-719AEA,2026-09-10,SP,Campinas,WhatsApp,Entregue,Correios,0.0,18.7,2026-09-17,2026-09-16,Sim
+2319,PED-71B9D9,2026-09-10,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-09-16,2026-09-14,Sim
+2320,PED-71D8C8,2026-09-10,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-09-16,2026-09-16,Sim
+2321,PED-71F7B7,2026-09-10,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-15,2026-09-13,Sim
+2322,PED-7216A6,2026-09-11,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-09-17,2026-09-18,Não
+2323,PED-723595,2026-09-11,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-09-18,2026-09-18,Sim
+2324,PED-725484,2026-09-11,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-09-17,2026-09-17,Sim
+2325,PED-727373,2026-09-11,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-09-18,2026-09-18,Sim
+2326,PED-729262,2026-09-13,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-09-18,2026-09-18,Sim
+2327,PED-72B151,2026-09-13,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-09-18,2026-09-18,Sim
+2328,PED-72D040,2026-09-13,RJ,Niterói,Site,Cancelado,Sem envio,19.9,16.92,2026-09-20,,
+2329,PED-72EF2F,2026-09-14,BA,Salvador,Site,Entregue,Loggi,39.9,33.92,2026-09-21,2026-09-19,Sim
+2330,PED-730E1E,2026-09-14,SP,São Paulo,WhatsApp,Entregue,Loggi,24.9,21.16,2026-09-20,2026-09-19,Sim
+2331,PED-732D0D,2026-09-14,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-09-21,2026-09-22,Não
+2332,PED-734BFC,2026-09-14,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-09-19,2026-09-18,Sim
+2333,PED-736AEB,2026-09-14,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-09-19,2026-09-20,Não
+2334,PED-7389DA,2026-09-14,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-09-21,2026-09-21,Sim
+2335,PED-73A8C9,2026-09-15,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-09-22,2026-09-20,Sim
+2336,PED-73C7B8,2026-09-15,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-09-20,2026-09-20,Sim
+2337,PED-73E6A7,2026-09-15,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-09-20,2026-09-19,Sim
+2338,PED-740596,2026-09-15,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-09-22,2026-09-20,Sim
+2339,PED-742485,2026-09-16,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-09-22,2026-09-23,Não
+2340,PED-744374,2026-09-16,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-09-23,2026-09-21,Sim
+2341,PED-746263,2026-09-16,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-09-23,2026-09-22,Sim
+2342,PED-748152,2026-09-16,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-09-23,2026-09-24,Não
+2343,PED-74A041,2026-09-17,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-09-22,2026-09-20,Sim
+2344,PED-74BF30,2026-09-17,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-23,2026-09-23,Sim
+2345,PED-74DE1F,2026-09-18,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-25,2026-09-25,Sim
+2346,PED-74FD0E,2026-09-18,MG,Belo Horizonte,WhatsApp,Entregue,Correios,0.0,18.7,2026-09-25,2026-09-25,Sim
+2347,PED-751BFD,2026-09-18,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-09-23,2026-09-22,Sim
+2348,PED-753AEC,2026-09-18,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-25,2026-09-26,Não
+2349,PED-7559DB,2026-09-19,PR,Curitiba,WhatsApp,Entregue,Correios,39.9,33.92,2026-09-26,2026-09-24,Sim
+2350,PED-7578CA,2026-09-19,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-09-25,2026-09-25,Sim
+2351,PED-7597B9,2026-09-19,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-09-26,2026-09-24,Sim
+2352,PED-75B6A8,2026-09-19,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-09-24,2026-09-23,Sim
+2353,PED-75D597,2026-09-19,RJ,Duque de Caxias,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-09-26,2026-09-25,Sim
+2354,PED-75F486,2026-09-20,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-09-27,2026-09-28,Não
+2355,PED-761375,2026-09-20,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-09-25,2026-09-24,Sim
+2356,PED-763264,2026-09-21,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-09-26,2026-09-27,Não
+2357,PED-765153,2026-09-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-27,2026-09-26,Sim
+2358,PED-767042,2026-09-21,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-09-27,2026-09-26,Sim
+2359,PED-768F31,2026-09-21,PR,Curitiba,Site,Entregue,Correios,39.9,33.92,2026-09-27,2026-09-25,Sim
+2360,PED-76AE20,2026-09-21,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-09-27,2026-09-26,Sim
+2361,PED-76CD0F,2026-09-22,RS,Porto Alegre,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-09-27,2026-09-28,Não
+2362,PED-76EBFE,2026-09-22,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-09-28,2026-09-28,Sim
+2363,PED-770AED,2026-09-22,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-09-27,2026-09-26,Sim
+2364,PED-7729DC,2026-09-22,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-09-27,2026-09-25,Sim
+2365,PED-7748CB,2026-09-22,ES,Vitória,Site,Entregue,Loggi,24.9,21.16,2026-09-28,2026-09-26,Sim
+2366,PED-7767BA,2026-09-23,SP,São Paulo,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-09-29,2026-09-28,Sim
+2367,PED-7786A9,2026-09-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-09-30,2026-09-29,Sim
+2368,PED-77A598,2026-09-24,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-10-01,2026-10-01,Sim
+2369,PED-77C487,2026-09-25,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,0.0,18.7,2026-10-01,2026-10-01,Sim
+2370,PED-77E376,2026-09-25,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-10-02,2026-10-02,Sim
+2371,PED-780265,2026-09-25,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-10-02,2026-10-03,Não
+2372,PED-782154,2026-09-26,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-10-03,2026-10-04,Não
+2373,PED-784043,2026-09-26,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-10-02,2026-09-30,Sim
+2374,PED-785F32,2026-09-26,RJ,Belford Roxo,Site,Entregue,Jadlog,0.0,18.7,2026-10-01,2026-10-01,Sim
+2375,PED-787E21,2026-09-26,RJ,Belford Roxo,WhatsApp,Entregue,Correios,19.9,16.92,2026-10-03,2026-10-04,Não
+2376,PED-789D10,2026-09-27,SP,São Paulo,Site,Cancelado,Sem envio,0.0,18.7,2026-10-04,,
+2377,PED-78BBFF,2026-09-27,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-10-03,2026-10-03,Sim
+2378,PED-78DAEE,2026-09-27,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-10-03,2026-10-04,Não
+2379,PED-78F9DD,2026-09-27,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-10-02,2026-10-02,Sim
+2380,PED-7918CC,2026-09-28,SP,São Paulo,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-10-05,2026-10-06,Não
+2381,PED-7937BB,2026-09-28,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-10-03,2026-10-02,Sim
+2382,PED-7956AA,2026-09-28,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-10-04,2026-10-05,Não
+2383,PED-797599,2026-09-28,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-10-03,2026-10-03,Sim
+2384,PED-799488,2026-09-29,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-05,2026-10-05,Sim
+2385,PED-79B377,2026-09-29,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-10-05,2026-10-05,Sim
+2386,PED-79D266,2026-09-29,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-10-06,2026-10-04,Sim
+2387,PED-79F155,2026-09-30,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,19.9,16.92,2026-10-07,,
+2388,PED-7A1044,2026-09-30,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-10-05,2026-10-05,Sim
+2389,PED-7A2F33,2026-09-30,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-10-05,2026-10-06,Não
+2390,PED-7A4E22,2026-10-01,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-10-06,2026-10-06,Sim
+2391,PED-7A6D11,2026-10-01,SP,Campinas,Site,Entregue,Correios,24.9,21.16,2026-10-08,2026-10-08,Sim
+2392,PED-7A8C00,2026-10-01,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-10-07,2026-10-06,Sim
+2393,PED-7AAAEF,2026-10-02,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-08,2026-10-08,Sim
+2394,PED-7AC9DE,2026-10-02,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-10-07,2026-10-07,Sim
+2395,PED-7AE8CD,2026-10-02,SP,São Paulo,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-10-07,2026-10-06,Sim
+2396,PED-7B07BC,2026-10-02,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-10-09,2026-10-08,Sim
+2397,PED-7B26AB,2026-10-03,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-10-08,2026-10-08,Sim
+2398,PED-7B459A,2026-10-03,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-09,2026-10-10,Não
+2399,PED-7B6489,2026-10-03,PE,Recife,Site,Entregue,Jadlog,39.9,33.92,2026-10-09,2026-10-09,Sim
+2400,PED-7B8378,2026-10-03,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-10-08,2026-10-09,Não
+2401,PED-7BA267,2026-10-04,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-10-10,2026-10-10,Sim
+2402,PED-7BC156,2026-10-04,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-10-11,2026-10-11,Sim
+2403,PED-7BE045,2026-10-04,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-10-10,2026-10-10,Sim
+2404,PED-7BFF34,2026-10-05,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-10-11,2026-10-11,Sim
+2405,PED-7C1E23,2026-10-05,ES,Vitória,Site,Entregue,Loggi,0.0,18.7,2026-10-10,2026-10-10,Sim
+2406,PED-7C3D12,2026-10-05,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-10-12,2026-10-13,Não
+2407,PED-7C5C01,2026-10-06,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-10-13,2026-10-13,Sim
+2408,PED-7C7AF0,2026-10-06,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-10-11,2026-10-11,Sim
+2409,PED-7C99DF,2026-10-07,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-10-14,2026-10-13,Sim
+2410,PED-7CB8CE,2026-10-07,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-10-14,2026-10-13,Sim
+2411,PED-7CD7BD,2026-10-07,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-10-14,2026-10-15,Não
+2412,PED-7CF6AC,2026-10-07,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-10-12,2026-10-13,Não
+2413,PED-7D159B,2026-10-08,SP,São Paulo,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-10-15,2026-10-16,Não
+2414,PED-7D348A,2026-10-08,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-10-13,2026-10-12,Sim
+2415,PED-7D5379,2026-10-08,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-10-14,2026-10-13,Sim
+2416,PED-7D7268,2026-10-09,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,19.9,16.92,2026-10-16,2026-10-17,Não
+2417,PED-7D9157,2026-10-09,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-10-16,2026-10-15,Sim
+2418,PED-7DB046,2026-10-09,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-10-16,2026-10-16,Sim
+2419,PED-7DCF35,2026-10-09,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-10-16,2026-10-16,Sim
+2420,PED-7DEE24,2026-10-10,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-10-16,2026-10-15,Sim
+2421,PED-7E0D13,2026-10-11,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-10-18,2026-10-17,Sim
+2422,PED-7E2C02,2026-10-11,PE,Recife,Site,Entregue,Loggi,39.9,33.92,2026-10-18,2026-10-18,Sim
+2423,PED-7E4AF1,2026-10-11,ES,Vitória,Site,Entregue,Jadlog,24.9,21.16,2026-10-17,2026-10-17,Sim
+2424,PED-7E69E0,2026-10-11,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-10-16,2026-10-16,Sim
+2425,PED-7E88CF,2026-10-12,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-10-18,2026-10-18,Sim
+2426,PED-7EA7BE,2026-10-12,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-10-19,2026-10-19,Sim
+2427,PED-7EC6AD,2026-10-12,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-10-17,2026-10-16,Sim
+2428,PED-7EE59C,2026-10-13,RJ,Niterói,Site,Entregue,Loggi,0.0,18.7,2026-10-20,2026-10-20,Sim
+2429,PED-7F048B,2026-10-13,ES,Vitória,Site,Entregue,Correios,24.9,21.16,2026-10-19,2026-10-20,Não
+2430,PED-7F237A,2026-10-13,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-10-18,2026-10-17,Sim
+2431,PED-7F4269,2026-10-15,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-10-20,2026-10-20,Sim
+2432,PED-7F6158,2026-10-16,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-10-21,2026-10-21,Sim
+2433,PED-7F8047,2026-10-17,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-10-23,2026-10-22,Sim
+2434,PED-7F9F36,2026-10-17,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-10-24,2026-10-23,Sim
+2435,PED-7FBE25,2026-10-17,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-10-22,2026-10-21,Sim
+2436,PED-7FDD14,2026-10-17,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-10-23,2026-10-24,Não
+2437,PED-7FFC03,2026-10-17,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-10-24,2026-10-23,Sim
+2438,PED-801AF2,2026-10-18,PR,Curitiba,WhatsApp,Entregue,Jadlog,39.9,33.92,2026-10-23,2026-10-24,Não
+2439,PED-8039E1,2026-10-18,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-24,2026-10-24,Sim
+2440,PED-8058D0,2026-10-18,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-10-25,2026-10-25,Sim
+2441,PED-8077BF,2026-10-18,RJ,Niterói,Site,Entregue,Jadlog,0.0,18.7,2026-10-23,2026-10-22,Sim
+2442,PED-8096AE,2026-10-18,SP,São Paulo,Site,Cancelado,Sem envio,0.0,18.7,2026-10-25,,
+2443,PED-80B59D,2026-10-19,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-10-25,2026-10-24,Sim
+2444,PED-80D48C,2026-10-19,RJ,Duque de Caxias,Site,Cancelado,Sem envio,0.0,18.7,2026-10-26,,
+2445,PED-80F37B,2026-10-19,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-10-24,2026-10-23,Sim
+2446,PED-81126A,2026-10-19,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-10-26,2026-10-25,Sim
+2447,PED-813159,2026-10-20,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-10-27,2026-10-27,Sim
+2448,PED-815048,2026-10-20,ES,Vitória,Site,Entregue,Loggi,24.9,21.16,2026-10-25,2026-10-26,Não
+2449,PED-816F37,2026-10-20,PR,Curitiba,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-10-26,2026-10-26,Sim
+2450,PED-818E26,2026-10-20,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-10-27,2026-10-25,Sim
+2451,PED-81AD15,2026-10-21,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-10-27,2026-10-27,Sim
+2452,PED-81CC04,2026-10-21,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-10-28,2026-10-29,Não
+2453,PED-81EAF3,2026-10-21,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-28,2026-10-26,Sim
+2454,PED-8209E2,2026-10-21,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,24.9,21.16,2026-10-27,2026-10-28,Não
+2455,PED-8228D1,2026-10-22,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-10-29,2026-10-27,Sim
+2456,PED-8247C0,2026-10-22,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-10-27,2026-10-27,Sim
+2457,PED-8266AF,2026-10-22,RS,Porto Alegre,WhatsApp,Cancelado,Sem envio,0.0,18.7,2026-10-29,,
+2458,PED-82859E,2026-10-22,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-10-29,2026-10-30,Não
+2459,PED-82A48D,2026-10-23,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-10-28,2026-10-28,Sim
+2460,PED-82C37C,2026-10-23,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-10-30,2026-10-31,Não
+2461,PED-82E26B,2026-10-23,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-10-28,2026-10-26,Sim
+2462,PED-83015A,2026-10-23,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-29,2026-10-30,Não
+2463,PED-832049,2026-10-23,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-10-28,2026-10-28,Sim
+2464,PED-833F38,2026-10-24,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-10-31,2026-10-29,Sim
+2465,PED-835E27,2026-10-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-10-31,2026-11-01,Não
+2466,PED-837D16,2026-10-24,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-10-29,2026-10-27,Sim
+2467,PED-839C05,2026-10-25,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-10-31,2026-10-29,Sim
+2468,PED-83BAF4,2026-10-25,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-01,2026-11-02,Não
+2469,PED-83D9E3,2026-10-25,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-01,2026-11-02,Não
+2470,PED-83F8D2,2026-10-25,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-10-30,2026-10-28,Sim
+2471,PED-8417C1,2026-10-25,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-01,2026-11-01,Sim
+2472,PED-8436B0,2026-10-26,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-11-01,2026-11-02,Não
+2473,PED-84559F,2026-10-26,MG,Belo Horizonte,Site,Entregue,Jadlog,24.9,21.16,2026-10-31,2026-10-31,Sim
+2474,PED-84748E,2026-10-26,RJ,Belford Roxo,Site,Entregue,Loggi,19.9,16.92,2026-11-02,2026-11-01,Sim
+2475,PED-84937D,2026-10-26,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-01,2026-10-31,Sim
+2476,PED-84B26C,2026-10-26,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-10-31,2026-10-30,Sim
+2477,PED-84D15B,2026-10-26,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-10-31,2026-10-29,Sim
+2478,PED-84F04A,2026-10-26,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-11-01,2026-10-30,Sim
+2479,PED-850F39,2026-10-27,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-11-02,2026-11-03,Não
+2480,PED-852E28,2026-10-27,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-03,2026-11-03,Sim
+2481,PED-854D17,2026-10-27,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-11-03,2026-11-01,Sim
+2482,PED-856C06,2026-10-27,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-11-02,2026-11-01,Sim
+2483,PED-858AF5,2026-10-27,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-11-03,2026-11-01,Sim
+2484,PED-85A9E4,2026-10-28,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-04,2026-11-05,Não
+2485,PED-85C8D3,2026-10-28,SP,São Paulo,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-11-03,2026-11-02,Sim
+2486,PED-85E7C2,2026-10-29,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-11-04,2026-11-05,Não
+2487,PED-8606B1,2026-10-29,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-05,2026-11-05,Sim
+2488,PED-8625A0,2026-10-29,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-11-03,2026-11-03,Sim
+2489,PED-86448F,2026-10-30,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-06,2026-11-07,Não
+2490,PED-86637E,2026-10-30,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-11-06,2026-11-04,Sim
+2491,PED-86826D,2026-10-31,ES,Vitória,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-06,2026-11-07,Não
+2492,PED-86A15C,2026-10-31,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-11-07,2026-11-08,Não
+2493,PED-86C04B,2026-10-31,RJ,Belford Roxo,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-07,2026-11-07,Sim
+2494,PED-86DF3A,2026-10-31,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-11-07,2026-11-07,Sim
+2495,PED-86FE29,2026-10-31,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-06,2026-11-04,Sim
+2496,PED-871D18,2026-10-31,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-07,2026-11-07,Sim
+2497,PED-873C07,2026-10-31,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-11-07,2026-11-07,Sim
+2498,PED-875AF6,2026-11-01,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-06,2026-11-06,Sim
+2499,PED-8779E5,2026-11-01,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-11-08,2026-11-08,Sim
+2500,PED-8798D4,2026-11-01,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-11-07,2026-11-07,Sim
+2501,PED-87B7C3,2026-11-01,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-06,2026-11-06,Sim
+2502,PED-87D6B2,2026-11-01,PE,Recife,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-11-08,2026-11-08,Sim
+2503,PED-87F5A1,2026-11-02,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-11-09,,
+2504,PED-881490,2026-11-02,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-11-07,2026-11-07,Sim
+2505,PED-88337F,2026-11-02,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-11-07,2026-11-07,Sim
+2506,PED-88526E,2026-11-02,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-11-07,2026-11-07,Sim
+2507,PED-88715D,2026-11-02,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-11-09,2026-11-07,Sim
+2508,PED-88904C,2026-11-03,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-11-09,2026-11-09,Sim
+2509,PED-88AF3B,2026-11-03,RS,Porto Alegre,Site,Entregue,Correios,39.9,33.92,2026-11-08,2026-11-08,Sim
+2510,PED-88CE2A,2026-11-03,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-09,2026-11-10,Não
+2511,PED-88ED19,2026-11-03,RS,Porto Alegre,Site,Entregue,Correios,0.0,18.7,2026-11-08,2026-11-09,Não
+2512,PED-890C08,2026-11-03,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-11-08,2026-11-09,Não
+2513,PED-892AF7,2026-11-03,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-08,2026-11-08,Sim
+2514,PED-8949E6,2026-11-03,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-11-10,2026-11-09,Sim
+2515,PED-8968D5,2026-11-03,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-11-09,2026-11-09,Sim
+2516,PED-8987C4,2026-11-04,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-11-11,2026-11-09,Sim
+2517,PED-89A6B3,2026-11-04,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-10,2026-11-09,Sim
+2518,PED-89C5A2,2026-11-04,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-11-09,2026-11-09,Sim
+2519,PED-89E491,2026-11-04,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-11,2026-11-12,Não
+2520,PED-8A0380,2026-11-05,RS,Porto Alegre,Site,Entregue,Loggi,39.9,33.92,2026-11-10,2026-11-09,Sim
+2521,PED-8A226F,2026-11-05,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-11-12,2026-11-10,Sim
+2522,PED-8A415E,2026-11-05,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-11-11,2026-11-09,Sim
+2523,PED-8A604D,2026-11-05,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-11,2026-11-09,Sim
+2524,PED-8A7F3C,2026-11-06,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-12,2026-11-13,Não
+2525,PED-8A9E2B,2026-11-06,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-11-11,2026-11-11,Sim
+2526,PED-8ABD1A,2026-11-06,RJ,Duque de Caxias,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-11-12,2026-11-13,Não
+2527,PED-8ADC09,2026-11-06,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-11-12,2026-11-12,Sim
+2528,PED-8AFAF8,2026-11-06,RJ,Belford Roxo,Site,Entregue,Loggi,0.0,18.7,2026-11-13,2026-11-14,Não
+2529,PED-8B19E7,2026-11-07,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-11-12,2026-11-12,Sim
+2530,PED-8B38D6,2026-11-07,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-11-14,2026-11-15,Não
+2531,PED-8B57C5,2026-11-07,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-11-14,2026-11-14,Sim
+2532,PED-8B76B4,2026-11-07,SP,Campinas,Site,Entregue,Jadlog,24.9,21.16,2026-11-12,2026-11-12,Sim
+2533,PED-8B95A3,2026-11-07,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-11-13,2026-11-14,Não
+2534,PED-8BB492,2026-11-07,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-11-13,2026-11-12,Sim
+2535,PED-8BD381,2026-11-07,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-11-13,2026-11-14,Não
+2536,PED-8BF270,2026-11-07,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-11-14,2026-11-12,Sim
+2537,PED-8C115F,2026-11-07,RJ,Niterói,WhatsApp,Entregue,Correios,19.9,16.92,2026-11-13,2026-11-11,Sim
+2538,PED-8C304E,2026-11-08,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-11-14,2026-11-14,Sim
+2539,PED-8C4F3D,2026-11-08,SP,São Paulo,Site,Cancelado,Sem envio,0.0,18.7,2026-11-15,,
+2540,PED-8C6E2C,2026-11-08,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-15,2026-11-14,Sim
+2541,PED-8C8D1B,2026-11-08,PE,Recife,Site,Entregue,Jadlog,0.0,18.7,2026-11-14,2026-11-15,Não
+2542,PED-8CAC0A,2026-11-08,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-13,2026-11-13,Sim
+2543,PED-8CCAF9,2026-11-08,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-11-15,2026-11-15,Sim
+2544,PED-8CE9E8,2026-11-09,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-11-16,2026-11-16,Sim
+2545,PED-8D08D7,2026-11-09,RJ,Duque de Caxias,Site,Entregue,Correios,19.9,16.92,2026-11-16,2026-11-15,Sim
+2546,PED-8D27C6,2026-11-09,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-11-14,2026-11-15,Não
+2547,PED-8D46B5,2026-11-09,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-14,2026-11-14,Sim
+2548,PED-8D65A4,2026-11-09,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-11-15,2026-11-14,Sim
+2549,PED-8D8493,2026-11-09,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-11-16,2026-11-15,Sim
+2550,PED-8DA382,2026-11-09,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-11-16,2026-11-17,Não
+2551,PED-8DC271,2026-11-09,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-14,2026-11-14,Sim
+2552,PED-8DE160,2026-11-09,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-11-14,2026-11-14,Sim
+2553,PED-8E004F,2026-11-10,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,19.9,16.92,2026-11-17,,
+2554,PED-8E1F3E,2026-11-10,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-11-17,2026-11-16,Sim
+2555,PED-8E3E2D,2026-11-10,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-11-16,2026-11-14,Sim
+2556,PED-8E5D1C,2026-11-11,SP,Campinas,Site,Entregue,Correios,24.9,21.16,2026-11-16,2026-11-15,Sim
+2557,PED-8E7C0B,2026-11-11,RJ,Niterói,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-18,2026-11-16,Sim
+2558,PED-8E9AFA,2026-11-11,RJ,Niterói,Site,Entregue,Loggi,19.9,16.92,2026-11-18,2026-11-18,Sim
+2559,PED-8EB9E9,2026-11-11,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-11-16,2026-11-14,Sim
+2560,PED-8ED8D8,2026-11-11,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-11-18,2026-11-19,Não
+2561,PED-8EF7C7,2026-11-12,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-11-17,2026-11-17,Sim
+2562,PED-8F16B6,2026-11-12,RJ,Duque de Caxias,WhatsApp,Entregue,Loggi,19.9,16.92,2026-11-17,2026-11-18,Não
+2563,PED-8F35A5,2026-11-12,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-11-17,2026-11-17,Sim
+2564,PED-8F5494,2026-11-12,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-11-17,2026-11-18,Não
+2565,PED-8F7383,2026-11-12,SP,Campinas,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-11-18,2026-11-17,Sim
+2566,PED-8F9272,2026-11-12,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-11-18,2026-11-18,Sim
+2567,PED-8FB161,2026-11-12,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-11-17,2026-11-17,Sim
+2568,PED-8FD050,2026-11-12,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-11-19,2026-11-19,Sim
+2569,PED-8FEF3F,2026-11-13,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-20,2026-11-20,Sim
+2570,PED-900E2E,2026-11-13,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-18,2026-11-18,Sim
+2571,PED-902D1D,2026-11-13,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-11-20,2026-11-21,Não
+2572,PED-904C0C,2026-11-13,BA,Salvador,Site,Entregue,Loggi,0.0,18.7,2026-11-19,2026-11-20,Não
+2573,PED-906AFB,2026-11-13,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-11-20,2026-11-21,Não
+2574,PED-9089EA,2026-11-14,BA,Salvador,WhatsApp,Entregue,Jadlog,39.9,33.92,2026-11-21,2026-11-21,Sim
+2575,PED-90A8D9,2026-11-14,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-11-19,2026-11-18,Sim
+2576,PED-90C7C8,2026-11-14,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-20,2026-11-20,Sim
+2577,PED-90E6B7,2026-11-14,PR,Curitiba,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-11-19,2026-11-19,Sim
+2578,PED-9105A6,2026-11-14,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-11-19,2026-11-20,Não
+2579,PED-912495,2026-11-14,RJ,Duque de Caxias,Site,Entregue,Loggi,19.9,16.92,2026-11-21,2026-11-20,Sim
+2580,PED-914384,2026-11-15,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-20,2026-11-20,Sim
+2581,PED-916273,2026-11-15,RJ,Niterói,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-11-21,2026-11-19,Sim
+2582,PED-918162,2026-11-15,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-11-22,2026-11-22,Sim
+2583,PED-91A051,2026-11-15,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-20,2026-11-19,Sim
+2584,PED-91BF40,2026-11-15,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-11-22,2026-11-23,Não
+2585,PED-91DE2F,2026-11-16,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-22,2026-11-23,Não
+2586,PED-91FD1E,2026-11-16,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-11-22,2026-11-20,Sim
+2587,PED-921C0D,2026-11-16,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-22,2026-11-22,Sim
+2588,PED-923AFC,2026-11-16,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-11-21,2026-11-21,Sim
+2589,PED-9259EB,2026-11-16,RJ,Belford Roxo,Site,Entregue,Correios,0.0,18.7,2026-11-21,2026-11-21,Sim
+2590,PED-9278DA,2026-11-16,PE,Recife,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-22,2026-11-23,Não
+2591,PED-9297C9,2026-11-16,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-11-21,2026-11-21,Sim
+2592,PED-92B6B8,2026-11-17,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-11-24,2026-11-23,Sim
+2593,PED-92D5A7,2026-11-17,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,19.9,16.92,2026-11-24,2026-11-24,Sim
+2594,PED-92F496,2026-11-17,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-11-24,2026-11-23,Sim
+2595,PED-931385,2026-11-17,SP,Campinas,Site,Entregue,Loggi,24.9,21.16,2026-11-22,2026-11-23,Não
+2596,PED-933274,2026-11-17,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-11-22,2026-11-22,Sim
+2597,PED-935163,2026-11-17,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-11-23,2026-11-23,Sim
+2598,PED-937052,2026-11-18,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-11-25,2026-11-25,Sim
+2599,PED-938F41,2026-11-18,BA,Salvador,Site,Entregue,Correios,39.9,33.92,2026-11-23,2026-11-23,Sim
+2600,PED-93AE30,2026-11-18,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-24,2026-11-25,Não
+2601,PED-93CD1F,2026-11-18,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-11-25,2026-11-25,Sim
+2602,PED-93EC0E,2026-11-18,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-23,2026-11-21,Sim
+2603,PED-940AFD,2026-11-18,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-11-24,2026-11-24,Sim
+2604,PED-9429EC,2026-11-18,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-11-24,2026-11-24,Sim
+2605,PED-9448DB,2026-11-18,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-11-23,2026-11-22,Sim
+2606,PED-9467CA,2026-11-19,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-11-24,2026-11-22,Sim
+2607,PED-9486B9,2026-11-19,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-11-26,2026-11-26,Sim
+2608,PED-94A5A8,2026-11-19,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-11-24,2026-11-25,Não
+2609,PED-94C497,2026-11-19,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-11-26,2026-11-25,Sim
+2610,PED-94E386,2026-11-19,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-11-26,2026-11-25,Sim
+2611,PED-950275,2026-11-20,PR,Curitiba,Site,Entregue,Jadlog,39.9,33.92,2026-11-26,2026-11-24,Sim
+2612,PED-952164,2026-11-20,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-11-27,2026-11-26,Sim
+2613,PED-954053,2026-11-20,PR,Curitiba,Site,Entregue,Jadlog,0.0,18.7,2026-11-26,2026-11-24,Sim
+2614,PED-955F42,2026-11-20,SP,São Paulo,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-27,2026-11-28,Não
+2615,PED-957E31,2026-11-20,SP,São Paulo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-11-27,2026-11-25,Sim
+2616,PED-959D20,2026-11-20,SP,São Paulo,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-11-26,2026-11-26,Sim
+2617,PED-95BC0F,2026-11-20,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-11-25,2026-11-25,Sim
+2618,PED-95DAFE,2026-11-20,SP,Campinas,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-25,2026-11-23,Sim
+2619,PED-95F9ED,2026-11-21,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-11-28,2026-11-28,Sim
+2620,PED-9618DC,2026-11-21,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-11-26,2026-11-25,Sim
+2621,PED-9637CB,2026-11-21,SP,Campinas,Site,Entregue,Correios,0.0,18.7,2026-11-28,2026-11-27,Sim
+2622,PED-9656BA,2026-11-21,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-11-26,2026-11-24,Sim
+2623,PED-9675A9,2026-11-21,RJ,Rio de Janeiro,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-11-26,2026-11-26,Sim
+2624,PED-969498,2026-11-21,BA,Salvador,WhatsApp,Entregue,Loggi,39.9,33.92,2026-11-28,2026-11-26,Sim
+2625,PED-96B387,2026-11-21,RJ,Duque de Caxias,WhatsApp,Entregue,Correios,19.9,16.92,2026-11-27,2026-11-27,Sim
+2626,PED-96D276,2026-11-22,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-29,2026-11-29,Sim
+2627,PED-96F165,2026-11-22,PE,Recife,WhatsApp,Entregue,Correios,0.0,18.7,2026-11-29,2026-11-29,Sim
+2628,PED-971054,2026-11-22,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-27,2026-11-27,Sim
+2629,PED-972F43,2026-11-22,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-11-29,2026-11-27,Sim
+2630,PED-974E32,2026-11-22,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-11-28,2026-11-27,Sim
+2631,PED-976D21,2026-11-22,MG,Belo Horizonte,Site,Entregue,Correios,24.9,21.16,2026-11-29,2026-11-27,Sim
+2632,PED-978C10,2026-11-22,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-11-29,2026-11-29,Sim
+2633,PED-97AAFF,2026-11-23,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-11-30,2026-11-28,Sim
+2634,PED-97C9EE,2026-11-23,MG,Belo Horizonte,Site,Entregue,Loggi,0.0,18.7,2026-11-30,2026-11-29,Sim
+2635,PED-97E8DD,2026-11-23,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-11-30,2026-12-01,Não
+2636,PED-9807CC,2026-11-23,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-28,2026-11-26,Sim
+2637,PED-9826BB,2026-11-23,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-11-29,2026-11-28,Sim
+2638,PED-9845AA,2026-11-23,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-11-29,2026-11-27,Sim
+2639,PED-986499,2026-11-24,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,19.9,16.92,2026-11-30,2026-11-29,Sim
+2640,PED-988388,2026-11-24,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-11-29,2026-11-27,Sim
+2641,PED-98A277,2026-11-24,BA,Salvador,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-12-01,2026-11-29,Sim
+2642,PED-98C166,2026-11-24,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-11-30,2026-12-01,Não
+2643,PED-98E055,2026-11-24,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-12-01,2026-11-29,Sim
+2644,PED-98FF44,2026-11-25,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-12-01,2026-12-02,Não
+2645,PED-991E33,2026-11-25,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-12-02,2026-12-01,Sim
+2646,PED-993D22,2026-11-25,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,19.9,16.92,2026-12-02,2026-12-03,Não
+2647,PED-995C11,2026-11-25,BA,Salvador,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-11-30,2026-12-01,Não
+2648,PED-997B00,2026-11-25,RJ,Duque de Caxias,Site,Entregue,Loggi,0.0,18.7,2026-12-01,2026-12-02,Não
+2649,PED-9999EF,2026-11-25,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-12-02,2026-11-30,Sim
+2650,PED-99B8DE,2026-11-25,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-12-01,2026-11-29,Sim
+2651,PED-99D7CD,2026-11-26,SP,São Paulo,WhatsApp,Entregue,Jadlog,0.0,18.7,2026-12-03,2026-12-04,Não
+2652,PED-99F6BC,2026-11-26,RJ,Rio de Janeiro,Site,Entregue,Correios,0.0,18.7,2026-12-01,2026-12-02,Não
+2653,PED-9A15AB,2026-11-26,RJ,Rio de Janeiro,Site,Entregue,Loggi,19.9,16.92,2026-12-02,2026-12-03,Não
+2654,PED-9A349A,2026-11-26,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-12-01,2026-11-29,Sim
+2655,PED-9A5389,2026-11-26,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-12-02,2026-12-02,Sim
+2656,PED-9A7278,2026-11-27,PE,Recife,Site,Entregue,Correios,0.0,18.7,2026-12-04,2026-12-04,Sim
+2657,PED-9A9167,2026-11-27,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-12-04,2026-12-03,Sim
+2658,PED-9AB056,2026-11-27,RJ,Duque de Caxias,Site,Entregue,Correios,0.0,18.7,2026-12-03,2026-12-04,Não
+2659,PED-9ACF45,2026-11-27,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-12-02,2026-12-01,Sim
+2660,PED-9AEE34,2026-11-28,PR,Curitiba,Site,Entregue,Correios,0.0,18.7,2026-12-03,2026-12-03,Sim
+2661,PED-9B0D23,2026-11-28,SP,Campinas,WhatsApp,Entregue,Jadlog,24.9,21.16,2026-12-05,2026-12-05,Sim
+2662,PED-9B2C12,2026-11-28,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-12-03,2026-12-02,Sim
+2663,PED-9B4B01,2026-11-28,BA,Salvador,Site,Entregue,Jadlog,0.0,18.7,2026-12-04,2026-12-02,Sim
+2664,PED-9B69F0,2026-11-28,RS,Porto Alegre,Site,Entregue,Loggi,0.0,18.7,2026-12-03,2026-12-04,Não
+2665,PED-9B88DF,2026-11-29,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-12-06,2026-12-04,Sim
+2666,PED-9BA7CE,2026-11-29,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-12-06,2026-12-04,Sim
+2667,PED-9BC6BD,2026-11-29,RJ,Rio de Janeiro,Site,Entregue,Correios,19.9,16.92,2026-12-05,2026-12-04,Sim
+2668,PED-9BE5AC,2026-11-29,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-12-05,2026-12-05,Sim
+2669,PED-9C049B,2026-11-29,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-12-05,2026-12-06,Não
+2670,PED-9C238A,2026-11-29,SP,São Paulo,WhatsApp,Entregue,Correios,24.9,21.16,2026-12-06,2026-12-06,Sim
+2671,PED-9C4279,2026-11-29,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,19.9,16.92,2026-12-04,2026-12-05,Não
+2672,PED-9C6168,2026-11-29,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-12-06,2026-12-06,Sim
+2673,PED-9C8057,2026-11-30,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-12-06,2026-12-05,Sim
+2674,PED-9C9F46,2026-11-30,ES,Vitória,Site,Entregue,Jadlog,0.0,18.7,2026-12-05,2026-12-06,Não
+2675,PED-9CBE35,2026-11-30,RJ,Duque de Caxias,WhatsApp,Entregue,Jadlog,19.9,16.92,2026-12-07,2026-12-05,Sim
+2676,PED-9CDD24,2026-11-30,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-12-05,2026-12-03,Sim
+2677,PED-9CFC13,2026-12-01,RJ,Rio de Janeiro,WhatsApp,Entregue,Correios,0.0,18.7,2026-12-08,2026-12-08,Sim
+2678,PED-9D1B02,2026-12-01,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-12-08,2026-12-08,Sim
+2679,PED-9D39F1,2026-12-01,MG,Belo Horizonte,WhatsApp,Entregue,Loggi,0.0,18.7,2026-12-06,2026-12-06,Sim
+2680,PED-9D58E0,2026-12-01,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-12-08,2026-12-09,Não
+2681,PED-9D77CF,2026-12-01,SP,São Paulo,Site,Entregue,Loggi,24.9,21.16,2026-12-06,2026-12-06,Sim
+2682,PED-9D96BE,2026-12-02,PR,Curitiba,Site,Entregue,Loggi,0.0,18.7,2026-12-08,2026-12-09,Não
+2683,PED-9DB5AD,2026-12-02,BA,Salvador,Site,Entregue,Jadlog,39.9,33.92,2026-12-07,2026-12-07,Sim
+2684,PED-9DD49C,2026-12-02,SP,São Paulo,Site,Entregue,Jadlog,24.9,21.16,2026-12-08,2026-12-06,Sim
+2685,PED-9DF38B,2026-12-02,RJ,Duque de Caxias,Site,Entregue,Jadlog,0.0,18.7,2026-12-09,2026-12-07,Sim
+2686,PED-9E127A,2026-12-02,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,19.9,16.92,2026-12-09,,
+2687,PED-9E3169,2026-12-02,RJ,Duque de Caxias,Site,Entregue,Jadlog,19.9,16.92,2026-12-07,2026-12-06,Sim
+2688,PED-9E5058,2026-12-03,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-12-08,2026-12-08,Sim
+2689,PED-9E6F47,2026-12-03,RJ,Belford Roxo,Site,Entregue,Jadlog,19.9,16.92,2026-12-09,2026-12-08,Sim
+2690,PED-9E8E36,2026-12-03,RJ,Belford Roxo,Site,Em trânsito,Jadlog,0.0,18.7,2026-12-08,,
+2691,PED-9EAD25,2026-12-03,SP,São Paulo,Site,Entregue,Jadlog,0.0,18.7,2026-12-09,2026-12-09,Sim
+2692,PED-9ECC14,2026-12-03,PE,Recife,Site,Em trânsito,Jadlog,39.9,33.92,2026-12-08,,
+2693,PED-9EEB03,2026-12-03,RJ,Niterói,Site,Cancelado,Sem envio,19.9,16.92,2026-12-10,,
+2694,PED-9F09F2,2026-12-03,SP,São Paulo,Site,Em trânsito,Jadlog,24.9,21.16,2026-12-10,,
+2695,PED-9F28E1,2026-12-04,BA,Salvador,Site,Entregue,Correios,39.9,33.92,2026-12-10,2026-12-08,Sim
+2696,PED-9F47D0,2026-12-04,RJ,Belford Roxo,WhatsApp,Entregue,Loggi,0.0,18.7,2026-12-09,2026-12-07,Sim
+2697,PED-9F66BF,2026-12-04,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-12-09,2026-12-08,Sim
+2698,PED-9F85AE,2026-12-04,RJ,Niterói,Site,Entregue,Correios,0.0,18.7,2026-12-10,2026-12-10,Sim
+2699,PED-9FA49D,2026-12-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-12-12,2026-12-12,Sim
+2700,PED-9FC38C,2026-12-05,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-12-12,2026-12-12,Sim
+2701,PED-9FE27B,2026-12-05,RJ,Belford Roxo,Site,Entregue,Correios,19.9,16.92,2026-12-11,2026-12-11,Sim
+2702,PED-A0016A,2026-12-05,RJ,Rio de Janeiro,WhatsApp,Entregue,Loggi,0.0,18.7,2026-12-12,2026-12-11,Sim
+2703,PED-A02059,2026-12-05,SP,São Paulo,Site,Entregue,Correios,0.0,18.7,2026-12-12,2026-12-12,Sim
+2704,PED-A03F48,2026-12-05,SP,Campinas,Site,Entregue,Jadlog,0.0,18.7,2026-12-12,2026-12-13,Não
+2705,PED-A05E37,2026-12-05,RJ,Rio de Janeiro,Site,Entregue,Jadlog,0.0,18.7,2026-12-11,2026-12-10,Sim
+2706,PED-A07D26,2026-12-05,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-12-12,2026-12-11,Sim
+2707,PED-A09C15,2026-12-05,RJ,Niterói,Site,Entregue,Jadlog,19.9,16.92,2026-12-11,2026-12-12,Não
+2708,PED-A0BB04,2026-12-06,MG,Belo Horizonte,Site,Entregue,Loggi,24.9,21.16,2026-12-13,2026-12-12,Sim
+2709,PED-A0D9F3,2026-12-06,RJ,Rio de Janeiro,Site,Entregue,Loggi,0.0,18.7,2026-12-13,2026-12-11,Sim
+2710,PED-A0F8E2,2026-12-06,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-12-13,2026-12-13,Sim
+2711,PED-A117D1,2026-12-06,SP,São Paulo,Site,Entregue,Correios,24.9,21.16,2026-12-12,2026-12-13,Não
+2712,PED-A136C0,2026-12-06,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-12-11,2026-12-11,Sim
+2713,PED-A155AF,2026-12-06,RJ,Rio de Janeiro,Site,Entregue,Jadlog,19.9,16.92,2026-12-13,2026-12-13,Sim
+2714,PED-A1749E,2026-12-07,SP,São Paulo,Site,Em trânsito,Correios,0.0,18.7,2026-12-14,,
+2715,PED-A1938D,2026-12-07,MG,Belo Horizonte,Site,Entregue,Correios,0.0,18.7,2026-12-12,2026-12-12,Sim
+2716,PED-A1B27C,2026-12-07,PR,Curitiba,Site,Em trânsito,Jadlog,39.9,33.92,2026-12-14,,
+2717,PED-A1D16B,2026-12-07,MG,Belo Horizonte,Site,Entregue,Jadlog,0.0,18.7,2026-12-12,2026-12-10,Sim
+2718,PED-A1F05A,2026-12-07,SP,São Paulo,Site,Entregue,Loggi,0.0,18.7,2026-12-12,2026-12-10,Sim
+2719,PED-A20F49,2026-12-07,SP,Campinas,Site,Entregue,Loggi,0.0,18.7,2026-12-13,2026-12-11,Sim
+2720,PED-A22E38,2026-12-07,RJ,Niterói,Site,Entregue,Correios,19.9,16.92,2026-12-13,2026-12-11,Sim
+2721,PED-A24D27,2026-12-07,RS,Porto Alegre,Site,Entregue,Jadlog,0.0,18.7,2026-12-13,2026-12-13,Sim
+2722,PED-A26C16,2026-12-08,PE,Recife,Site,Entregue,Loggi,0.0,18.7,2026-12-13,2026-12-13,Sim
+2723,PED-A28B05,2026-12-08,RJ,Belford Roxo,Site,Em trânsito,Loggi,0.0,18.7,2026-12-14,,
+2724,PED-A2A9F4,2026-12-08,SP,São Paulo,Site,Em trânsito,Jadlog,0.0,18.7,2026-12-15,,
+2725,PED-A2C8E3,2026-12-08,RJ,Rio de Janeiro,Site,Em trânsito,Correios,19.9,16.92,2026-12-14,,
+2726,PED-A2E7D2,2026-12-08,ES,Vitória,Site,Entregue,Correios,0.0,18.7,2026-12-13,2026-12-11,Sim
+2727,PED-A306C1,2026-12-08,SP,São Paulo,WhatsApp,Em trânsito,Correios,24.9,21.16,2026-12-14,,
+2728,PED-A325B0,2026-12-09,RJ,Rio de Janeiro,Site,Em trânsito,Jadlog,0.0,18.7,2026-12-14,,
+2729,PED-A3449F,2026-12-09,SP,São Paulo,Site,Em trânsito,Loggi,0.0,18.7,2026-12-14,,
+2730,PED-A3638E,2026-12-09,RJ,Rio de Janeiro,Site,Em trânsito,Loggi,19.9,16.92,2026-12-14,,
+2731,PED-A3827D,2026-12-09,RJ,Rio de Janeiro,Site,Enviado,Correios,0.0,18.7,2026-12-16,,
+2732,PED-A3A16C,2026-12-09,SP,Campinas,Site,Em trânsito,Jadlog,0.0,18.7,2026-12-14,,
+2733,PED-A3C05B,2026-12-09,RJ,Rio de Janeiro,WhatsApp,Enviado,Correios,0.0,18.7,2026-12-16,,
+2734,PED-A3DF4A,2026-12-10,PR,Curitiba,Site,Enviado,Correios,0.0,18.7,2026-12-16,,
+2735,PED-A3FE39,2026-12-10,RJ,Rio de Janeiro,Site,Enviado,Loggi,19.9,16.92,2026-12-16,,
+2736,PED-A41D28,2026-12-10,SP,São Paulo,Site,Em trânsito,Correios,0.0,18.7,2026-12-15,,
+2737,PED-A43C17,2026-12-10,MG,Belo Horizonte,WhatsApp,Em trânsito,Correios,24.9,21.16,2026-12-15,,
+2738,PED-A45B06,2026-12-10,RS,Porto Alegre,Site,Enviado,Correios,0.0,18.7,2026-12-16,,
+2739,PED-A479F5,2026-12-10,RJ,Rio de Janeiro,Site,Enviado,Jadlog,0.0,18.7,2026-12-17,,
+2740,PED-A498E4,2026-12-10,SP,São Paulo,Site,Em trânsito,Loggi,0.0,18.7,2026-12-15,,
+2741,PED-A4B7D3,2026-12-11,SP,São Paulo,Site,Enviado,Correios,24.9,21.16,2026-12-16,,
+2742,PED-A4D6C2,2026-12-11,SP,São Paulo,WhatsApp,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2743,PED-A4F5B1,2026-12-11,RJ,Rio de Janeiro,Site,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2744,PED-A514A0,2026-12-11,RS,Porto Alegre,Site,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2745,PED-A5338F,2026-12-11,PR,Curitiba,Site,Em separação,Sem envio,39.9,33.92,2026-12-18,,
+2746,PED-A5527E,2026-12-11,PR,Curitiba,Site,Enviado,Jadlog,0.0,18.7,2026-12-16,,
+2747,PED-A5716D,2026-12-11,SP,Campinas,Site,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2748,PED-A5905C,2026-12-11,RJ,Rio de Janeiro,Site,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2749,PED-A5AF4B,2026-12-11,RS,Porto Alegre,WhatsApp,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2750,PED-A5CE3A,2026-12-11,ES,Vitória,Site,Enviado,Loggi,24.9,21.16,2026-12-16,,
+2751,PED-A5ED29,2026-12-12,RJ,Rio de Janeiro,Site,Cancelado,Sem envio,0.0,18.7,2026-12-19,,
+2752,PED-A60C18,2026-12-12,SP,São Paulo,Site,Pago,Sem envio,0.0,18.7,2026-12-19,,
+2753,PED-A62B07,2026-12-12,RJ,Niterói,Site,Em separação,Sem envio,0.0,18.7,2026-12-18,,
+2754,PED-A649F6,2026-12-12,SP,Campinas,Site,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2755,PED-A668E5,2026-12-12,MG,Belo Horizonte,Site,Em separação,Sem envio,0.0,18.7,2026-12-17,,
+2756,PED-A687D4,2026-12-12,RJ,Rio de Janeiro,WhatsApp,Em separação,Sem envio,0.0,18.7,2026-12-18,,
+2757,PED-A6A6C3,2026-12-13,RJ,Rio de Janeiro,Site,Pago,Sem envio,0.0,18.7,2026-12-20,,
+2758,PED-A6C5B2,2026-12-13,RJ,Niterói,Site,Pago,Sem envio,19.9,16.92,2026-12-19,,
+2759,PED-A6E4A1,2026-12-13,RJ,Rio de Janeiro,Site,Pago,Sem envio,0.0,18.7,2026-12-18,,
+2760,PED-A70390,2026-12-13,MG,Belo Horizonte,WhatsApp,Pago,Sem envio,24.9,21.16,2026-12-18,,
+2761,PED-A7227F,2026-12-13,MG,Belo Horizonte,Site,Pago,Sem envio,0.0,18.7,2026-12-20,,
+2762,PED-A7416E,2026-12-13,RS,Porto Alegre,Site,Pago,Sem envio,0.0,18.7,2026-12-18,,
+2763,PED-A7605D,2026-12-13,BA,Salvador,WhatsApp,Pago,Sem envio,0.0,18.7,2026-12-20,,
+2764,PED-LXP2RI,2026-12-13,RJ,Niterói,Site,Pago,Sem envio,0.0,18.7,2026-12-21,,
